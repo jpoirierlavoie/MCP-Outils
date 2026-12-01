@@ -35,6 +35,7 @@ jobs:
           PR_URL: ${{ github.event.pull_request.html_url }}
           ECOSYSTEM: ${{ steps.metadata.outputs.package-ecosystem }}
           DEP_TYPE: ${{ steps.metadata.outputs.dependency-type }}
+          DEP_NAMES: ${{ steps.metadata.outputs.dependency-names }}
           UPDATE_TYPE: ${{ steps.metadata.outputs.update-type }}
         run: |
           set -euo pipefail
@@ -49,7 +50,14 @@ jobs:
             github_actions|github-actions) ;;
             npm_and_yarn|npm)
               case "$DEP_TYPE" in
-                direct:development) ;;
+                direct:development)
+                  case ",${DEP_NAMES}," in
+                    *,zod,*|*,@poirierlavoie/mcp-socle,*)
+                      echo "Skipping auto-merge for bundled runtime package (${DEP_NAMES}); merge manually so deploy.yml runs."
+                      exit 0
+                      ;;
+                  esac
+                  ;;
                 *)
                   echo "Skipping auto-merge for npm dependency-type=${DEP_TYPE}."
                   exit 0
