@@ -2,12 +2,12 @@
   "metadata": {
     "source": "Banque du Canada — API Valet (V80691311 taux préférentiel, V39079 taux cible du financement à un jour, V122530 taux officiel d'escompte)",
     "source_url": "https://www.bankofcanada.ca/valet/",
-    "verified_at": "2026-11-25",
-    "table_version": "2026-11-18",
+    "verified_at": "2026-12-01",
+    "table_version": "2026-11-25",
     "unit": "basis_points",
     "prime_series_id": "V80691311",
     "first_date": "2001-01-01",
-    "last_verified_date": "2026-11-18"
+    "last_verified_date": "2026-11-25"
   },
   "series": {
     "V80691311": {
@@ -15,7 +15,7 @@
       "label_en": "Chartered bank prime rate",
       "frequency": "weekly_wednesday",
       "first_date": "2001-01-01",
-      "last_date": "2026-11-18",
+      "last_date": "2026-11-25",
       "changes": [
         {
           "effective_from": "2001-01-01",
@@ -320,7 +320,7 @@
       "label_en": "Target for the overnight rate (business daily)",
       "frequency": "business_daily",
       "first_date": "2009-04-21",
-      "last_date": "2026-11-23",
+      "last_date": "2026-11-27",
       "changes": [
         {
           "effective_from": "2009-04-21",
@@ -465,7 +465,7 @@
       "label_en": "Bank Rate (monthly)",
       "frequency": "monthly_first_of_month",
       "first_date": "2001-01-01",
-      "last_date": "2026-10-01",
+      "last_date": "2026-11-01",
       "changes": [
         {
           "effective_from": "2001-01-01",
@@ -746,6 +746,10 @@
         {
           "effective_from": "2025-11-01",
           "rate_bps": 250
+        },
+        {
+          "effective_from": "2026-11-01",
+          "rate_bps": 275
         }
       ]
     }
