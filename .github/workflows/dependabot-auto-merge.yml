@@ -51,7 +51,7 @@ jobs:
             npm_and_yarn|npm)
               case "$DEP_TYPE" in
                 direct:development)
-                  case ",${DEP_NAMES}," in
+                  case ",${DEP_NAMES// /}," in
                     *,zod,*|*,@poirierlavoie/mcp-socle,*)
                       echo "Skipping auto-merge for bundled runtime package (${DEP_NAMES}); merge manually so deploy.yml runs."
                       exit 0
