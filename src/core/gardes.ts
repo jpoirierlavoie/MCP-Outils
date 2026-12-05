@@ -43,6 +43,10 @@ export const GARDE_CODES = [
   "ADRESSE_LOT_MULTI_OU_COPROPRIETE",
   "ADRESSE_LOT_OU_MATRICULE_IMMEUBLE_PARENT",
   "TERMINOLOGIE_AIDE_REDACTION_NON_NORMATIVE",
+  "RECOURS_INDICATIF_VERIFIER_LOIS",
+  "RECOURS_DECHEANCE_OU_AVIS_PREALABLE",
+  "RECOURS_LOI_HORS_CORPUS_MCP_LOIS",
+  "RECOURS_HORS_PERIMETRE_LITIGE_CIVIL",
 ] as const;
 
 const GardeCodeSchema = z.enum(GARDE_CODES);
@@ -147,6 +151,14 @@ const GARDE_MESSAGES: Record<GardeCode, string> = {
     "Repli sur l'immeuble parent (numero_unite = '') : l'unité demandée est absente du RQA ou sa fiche ne porte pas de numéro de lot ou de matricule propre ; les données cadastrales ou d'évaluation affichées proviennent de la fiche du bâtiment principal. En copropriété divise, ce lot parent ne constitue pas le lot de la partie privative (art. 3030 al. 2 et 3032 C.c.Q.).",
   TERMINOLOGIE_AIDE_REDACTION_NON_NORMATIVE:
     "Les équivalents terminologiques (hors attestations textuelles tirées des lois consolidées) constituent une aide à la rédaction bijuridique ; en droit québécois, les versions française et anglaise des lois ont la même valeur juridique sous réserve de la préséance du texte français en cas de divergence que les règles ordinaires d'interprétation ne permettent pas de résoudre (art. 7 par. 3° et 7.1 de la Charte de la langue française).",
+  RECOURS_INDICATIF_VERIFIER_LOIS:
+    "Les fondements, délais, qualifications et régimes de calendrier retournés sont des pistes d'orientation indicatives et non un avis juridique ni une date ferme : toujours lire le texte consolidé verbatim via MCP-Legislation (lois.get_articles sur pistes_lois, en ouvrant le silo domain indiqué lorsqu'il diffère de 'core'), vérifier le point de départ factuel, toute suspension, interruption (signification dans les 60 jours suivant l'expiration, art. 2892 C.c.Q.) ou renonciation, et faire confirmer l'échéance finale par l'avocat responsable.",
+  RECOURS_DECHEANCE_OU_AVIS_PREALABLE:
+    "Présence d'une déchéance, d'un délai de rigueur ou d'un avis préalable : la déchéance doit être soulevée d'office par le tribunal (art. 2878 C.c.Q.) et ne se suspend ni ne s'interrompt en principe. Vérifier toutefois les dispositions expresses permettant de relever du défaut (p. ex. art. 363 C.p.c., art. 106 L.J.A., art. 15 L.I.T.A.T., art. 11 L.A.A.) ainsi que les avis préalables obligatoires (art. 1739, 2050 C.c.Q., art. 585 L.C.V., art. 1112.1 C.M.) et la protection du préjudice corporel (art. 2930 C.c.Q.).",
+  RECOURS_LOI_HORS_CORPUS_MCP_LOIS:
+    "Au moins une loi citée dans cette fiche est absente des 134 textes indexés dans MCP-Legislation (hors_corpus_lois) : une recherche vide dans lois ne signifie jamais que le droit commun s'applique. Consulter directement le texte officiel sur LégisQuébec ou Justice Canada.",
+  RECOURS_HORS_PERIMETRE_LITIGE_CIVIL:
+    "Au moins un recours affiché relève du droit familial (FAM-01 à FAM-07, APP-06) ou du droit pénal/réglementaire (APP-07), hors du périmètre rédactionnel du greffon droit-civil-quebecois : ces entrées sont fournies à des fins d'intérêt public, de triage d'urgence à l'ouverture de dossier et d'avertissement de délais lors d'un refus ou renvoi de mandat.",
 };
 
 export function makeGarde(code: GardeCode, detail?: string): Garde {

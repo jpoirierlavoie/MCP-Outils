@@ -166,9 +166,9 @@ describe("page publique GET / et fichiers de découverte", () => {
   it("couvre 1:1 les outils du serveur, les traductions anglaises, la navigation de suite, les id uniques et le JSON-LD", () => {
     const html = pagePubliqueHtml();
     const descripteurs = listToolDescriptors();
-    expect(descripteurs).toHaveLength(15);
+    expect(descripteurs).toHaveLength(16);
     expect(new Set(descripteurs.map((d) => d.family))).toEqual(
-      new Set(["calcul", "greffe", "registre", "adresse", "terminologie", "economie"]),
+      new Set(["calcul", "recours", "greffe", "registre", "adresse", "terminologie", "economie"]),
     );
 
     expect(Object.keys(OUTILS_EN).sort()).toEqual(descripteurs.map((d) => d.name).sort());
@@ -197,6 +197,7 @@ describe("page publique GET / et fichiers de découverte", () => {
     expect(html).toContain('href="https://jurisprudence.poirierlavoie.ca/"');
     expect(html).toContain('href="#contenu-principal"');
     expect(html).toContain('<h3 id="sc-calendrier_holidays">');
+    expect(html).toContain('<h3 id="sc-prescription_recours">');
     const titleMatch = /<title data-fr="[^"]+" data-en="[^"]+">([^<]+)<\/title>/.exec(html);
     expect(titleMatch).not.toBeNull();
     expect(titleMatch![1]!.length).toBeLessThanOrEqual(65);

@@ -48,6 +48,22 @@ export const OUTILS_EN: Readonly<Record<string, OutilEn>> = {
       "art. 28 T.A.A. rates (Revenu Québec), fixed contractual rate, or Bank of Canada Prime " +
       "(V80691311) + margin (spread_bps). Never extrapolates past the latest verified date.",
   },
+  prescription_recours: {
+    titre: "Taxonomy of actions and prescription deadlines (Québec)",
+    resume: [
+      "Looks up Québec civil, commercial, administrative, labour, and appellate causes of action across 20 categories and 142 named actions (substantive basis, indicative prescription/forfeiture/prior-notice deadlines, starting points, traps, and transversal C.C.P./C.C.Q. rules).",
+      "Returns routing pointers to MCP-Legislation ('lois', including non-'core' silos and out-of-corpus flags) and suggested calendar regimes for calendrier_deadlines without ever replacing primary statute verification.",
+    ],
+    texte:
+      "Offline lookup across Québec's curated taxonomy of legal actions (20 categories and 142 named " +
+      "actions: REC, CON, RCV, RES, GAG, IMM, CST, COR, HYP, FAI, FAM, SUC, DEC, CJP, INJ, EXE, " +
+      "TRN, ADM, TRV, APP). Returns doctrinal qualification (personal/real/mixed, contractual/" +
+      "extracontractual/statutory, remedy), core statutory basis, indicative deadline (prescription, " +
+      "forfeiture, prior notice, imprescriptible), factual starting-point traps, suggested regimes " +
+      "for calendrier_deadlines, exact routing pointers to MCP-Legislation ('lois', including sectoral " +
+      "domains and out-of-corpus flags), and transversal procedural rules (art. 2892 C.C.Q., art. 107 " +
+      "al. 3 & 173 C.C.P.).",
+  },
   greffe_parse_number: {
     titre: "Québec court file number (offline)",
     resume: [
@@ -204,11 +220,11 @@ export const OUTILS_EN: Readonly<Record<string, OutilEn>> = {
 } as const;
 
 export const EN = {
-  titre: "MCP Tools — Deadlines, Interest, Registries, Legal Terminology & Economy",
+  titre: "MCP Tools — Actions, Deadlines, Interest, Registries, Terms & Economy",
 
   intro: [
     "Free connector reserved for active Barreau du Québec members in good standing for Québec civil and commercial litigation (via acces.poirierlavoie.ca, no CanLII API key required). " +
-      "It lets your AI assistant compute statutory holidays, C.C.P. deadlines, art. 1619 C.C.Q. " +
+      "It lets your AI assistant look up Québec causes of action and prescription/forfeiture traps, compute statutory holidays, C.C.P. deadlines, art. 1619 C.C.Q. " +
       "interest, and TAL rent adjustments accurately, and look up court file numbers, courthouses, " +
       "business registries (REQ, RBQ, OPC, RENA, Corporations Canada, GLEIF), civic addresses/lots (RQA), " +
       "bijural terminology, Bank of Canada rates, StatCan CPI, and CMHC rents.",
@@ -234,6 +250,13 @@ export const EN = {
       "Interpretation Acts, and the Civil Code of Québec (art. 1618–1620 C.C.Q., art. 28 T.A.A. " +
       `rates through quarter ${lafRatesJson.metadata.last_quarter} and Bank of Canada chartered ` +
       `bank Prime rate V80691311 verified through ${bocPrimeRatesJson.metadata.last_verified_date}).`,
+  ],
+  familleRecours: "Taxonomy of actions, legal bases, and prescription (Québec)",
+  familleRecoursTexte: [
+    "One offline tool backed by a curated taxonomy of 20 categories and 142 named Québec legal " +
+      "actions (substantive basis, indicative prescription/forfeiture/prior-notice deadlines, " +
+      "transversal procedural rules, and routing pointers to MCP-Legislation). Guides statutory " +
+      "research without ever replacing official statute texts.",
   ],
   familleGreffe: "Local Québec tables — court file numbers and courthouses",
   familleGreffeTexte: [
@@ -275,7 +298,7 @@ export const EN = {
     "The Description column stays in French in both views because those sentences are the exact " +
       "canonical strings sent to the assistant.",
   ],
-  schemaResume: "Show parameter tables for all 15 tools (technical reference)",
+  schemaResume: "Show parameter tables for all 16 tools (technical reference)",
   colParam: "Parameter",
   colType: "Type",
   colContrainte: "Constraints",
