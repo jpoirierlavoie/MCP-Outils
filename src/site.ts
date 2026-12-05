@@ -41,7 +41,7 @@ function biP(fr: readonly string[], en: readonly string[]): string {
 }
 
 export const SECTIONS = [
-  { id: "outils", fr: "Les 15 outils", en: "The 15 tools" },
+  { id: "outils", fr: "Les 16 outils", en: "The 16 tools" },
   { id: "dossier", fr: "Numéro de dossier", en: "Court file numbers" },
   { id: "greffes", fr: "Greffes et palais", en: "Registries and courthouses" },
   { id: "acces", fr: "Accès et installation", en: "Access & setup" },
@@ -327,7 +327,7 @@ function entete(): string {
   return `<header>
 ${barreSuite()}
 <div class="bar">
-<h1>${bi("MCP Outils — Délais, intérêts, greffes, registres, terminologie et économie", EN.titre)}</h1>
+<h1>${bi("MCP Outils — Recours, délais, intérêts, greffes, registres et économie", EN.titre)}</h1>
 <div class="btns">
 <button id="theme" type="button" title="Thème / Theme">${etat("auto", "◐ Auto", "◐ Auto")}${etat("light", `${SOLEIL} Clair`, `${SOLEIL} Light`)}${etat("dark", "☾ Sombre", "☾ Dark")}</button>
 <button id="bascule" type="button" title="Français / English">FR&nbsp;·&nbsp;EN</button>
@@ -336,7 +336,7 @@ ${barreSuite()}
 ${biP(
   [
     "Connecteur gratuit réservé aux membres actifs en règle du Barreau du Québec pour la pratique du litige civil et commercial québécois " +
-      "(via acces.poirierlavoie.ca, aucune clé API CanLII requise). Il permet à votre assistant IA de calculer avec exactitude " +
+      "(via acces.poirierlavoie.ca, aucune clé API CanLII requise). Il permet à votre assistant IA de repérer les fondements et délais de prescription des recours, de calculer avec exactitude " +
       "les jours fériés, les délais de procédure, les intérêts (art. 1619 C.c.Q.) et la fixation " +
       "de loyer TAL, et de consulter hors ligne les dossiers de cour, palais de justice, registres " +
       "d'entreprises (REQ, RBQ, OPC, RENA, Corporations Canada, GLEIF), adresses/lots RQA, " +
@@ -378,6 +378,10 @@ export const RESUME_OUTILS_FR: Readonly<Record<string, readonly string[]>> = {
   interets_1619: [
     "Calcule au cent près les intérêts légaux (5 %), l'indemnité additionnelle de l'art. 1619 C.c.Q. (taux trimestriels art. 28 L.A.F. de Revenu Québec), un taux contractuel fixe ou le taux préférentiel BDC (série V80691311) majoré d'une marge (spread_bps), jusqu'à 50 tranches.",
     "N'extrapole jamais au-delà du dernier trimestre L.A.F. publié ni de la dernière date préférentielle vérifiée.",
+  ],
+  prescription_recours: [
+    "Consulte hors ligne la taxonomie québécoise des actions en justice (20 catégories et 142 recours nommés) : siège du droit d'action, qualification, délais indicatifs (prescription, déchéance, avis préalable), pièges et règles transversales C.p.c./C.c.Q.",
+    "Fournit des pistes exactes vers MCP-Legislation (« lois », y compris les silos sectoriels et textes hors corpus) et les régimes suggérés pour calendrier_deadlines, sans jamais remplacer la lecture des lois officielles.",
   ],
   greffe_parse_number: [
     "Décompose un numéro de dossier judiciaire québécois (ou un préfixe comme TAL-, TAQ-, C.F.-) pour indiquer le greffe, le palais de justice, le district judiciaire, le tribunal et sa compétence.",
@@ -448,6 +452,7 @@ ${marqueurAppel(d)}
 
   const tous = listToolDescriptors();
   const calculs = tous.filter((d) => d.family === "calcul");
+  const recours = tous.filter((d) => d.family === "recours");
   const greffe = tous.filter((d) => d.family === "greffe");
   const registre = tous.filter((d) => d.family === "registre");
   const adresse = tous.filter((d) => d.family === "adresse");
@@ -472,6 +477,17 @@ ${biP(
   EN.familleCalculTexte,
 )}
 ${calculs.map(carte).join("\n")}
+<h3>${bi("Taxonomie des recours, fondements et prescription (Québec)", EN.familleRecours)}</h3>
+${biP(
+  [
+    "Un outil embarquant une taxonomie curée de 20 catégories et 142 recours nommés en droit québécois " +
+      "(fondement substantiel, délai indicatif de prescription, déchéance ou avis préalable, règles " +
+      "transversales d'instance et pistes exactes vers MCP-Legislation). Oriente la recherche sans " +
+      "jamais remplacer la lecture des textes consolidés officiels.",
+  ],
+  EN.familleRecoursTexte,
+)}
+${recours.map(carte).join("\n")}
 <h3>${bi("Tables locales du Québec — numéros de dossier et palais de justice", EN.familleGreffe)}</h3>
 ${biP(
   [
@@ -620,7 +636,7 @@ ${biP(
   EN.schemaTexte,
 )}
 <details>
-<summary>${bi("Afficher les tables de paramètres des 15 outils (référence technique)", EN.schemaResume)}</summary>
+<summary>${bi("Afficher les tables de paramètres des 16 outils (référence technique)", EN.schemaResume)}</summary>
 ${listToolDescriptors().map(bloc).join("\n")}
 </details>
 </section>`;
@@ -870,10 +886,7 @@ function construireJsonLd(): string {
         "@type": "WebSite",
         "@id": `${ORIGINE_SITE}/#site`,
         url: `${ORIGINE_SITE}/`,
-        name: [
-          "MCP Outils — Délais, intérêts, greffes, registres, terminologie et économie",
-          EN.titre,
-        ],
+        name: ["MCP Outils — Recours, délais, intérêts, greffes, registres et économie", EN.titre],
         inLanguage: ["fr-CA", "en-CA"],
         isPartOf: {
           "@type": "SoftwareApplication",
@@ -899,10 +912,10 @@ function construireJsonLd(): string {
         "@type": "Dataset",
         "@id": `${ORIGINE_SITE}/#open-data`,
         name: [
-          "Tables judiciaires MJQ, taux art. 28 L.A.F., taux BdC, IPC StatCan, critères TAL, registres d'entreprises, adresses RQA et terminologie bijuridique",
-          "MJQ judicial directories, art. 28 T.A.A. rates, BoC rates, StatCan CPI/CMHC, TAL rent criteria, business registries, RQA addresses, and bijural terminology",
+          "Taxonomie des recours, tables judiciaires MJQ, taux art. 28 L.A.F., taux BdC, IPC StatCan, critères TAL, registres d'entreprises, adresses RQA et terminologie bijuridique",
+          "Action & prescription taxonomy, MJQ judicial directories, art. 28 T.A.A. rates, BoC rates, StatCan CPI/CMHC, TAL rent criteria, business registries, RQA addresses, and bijural terminology",
         ],
-        description: `57 registries across 36 judicial districts (MJQ surveyed ${RELEVE_LE}, registry attachments ${MJQ_MAJ}), art. 28 L.A.F. rates through ${lafRatesJson.metadata.last_quarter}, Bank of Canada rates through ${bocPrimeRatesJson.metadata.last_verified_date}, and read-only REQ/RBQ/OPC/RENA, Corporations Canada, GLEIF (CC0 1.0), RQA, StatCan (10-10-0008-01, 18-10-0004-01, 18-10-0005-01, 34-10-0133-01), TAL T-15.01 r. 2, and bijural terminology snapshots.`,
+        description: `Action & prescription taxonomy (20 categories, 142 actions), 57 registries across 36 judicial districts (MJQ surveyed ${RELEVE_LE}, registry attachments ${MJQ_MAJ}), art. 28 L.A.F. rates through ${lafRatesJson.metadata.last_quarter}, Bank of Canada rates through ${bocPrimeRatesJson.metadata.last_verified_date}, and read-only REQ/RBQ/OPC/RENA, Corporations Canada, GLEIF (CC0 1.0), RQA, StatCan (10-10-0008-01, 18-10-0004-01, 18-10-0005-01, 34-10-0133-01), TAL T-15.01 r. 2, and bijural terminology snapshots.`,
         url: `${ORIGINE_SITE}/#greffes`,
         inLanguage: ["fr-CA", "en-CA"],
         dateModified: RELEVE_LE,
@@ -915,10 +928,10 @@ function construireJsonLd(): string {
 
 function renderSite(): string {
   const corps = [entete(), outils(), dossier(), greffes(), acces(), schemas(), pied()].join("\n");
-  const titrePage = "MCP Outils — Délais, intérêts, greffes, registres et économie";
-  const titrePageEn = "MCP Tools — Deadlines, Interest, Registries, Terms, Economy";
+  const titrePage = "MCP Outils — Recours, délais, intérêts, greffes et économie";
+  const titrePageEn = "MCP Tools — Actions, Deadlines, Interest, Registries, Economy";
   const descMeta =
-    "Serveur MCP sans journalisation : délais C.p.c., intérêts art. 1619 C.c.Q., greffes, registres, adresses RQA, terminologie, taux BdC, IPC et loyer TAL.";
+    "MCP sans journalisation : prescription et recours, délais C.p.c., intérêts 1619, greffes, registres, adresses RQA, terminologie, BdC, IPC et TAL.";
 
   return `<!doctype html>
 <html lang="fr" class="l-fr">
@@ -1005,7 +1018,7 @@ function construireLlmsTxt(): string {
     `- OAuth 2.1 Protected Resource Metadata (RFC 9728): ${ORIGINE_SITE}/.well-known/oauth-protected-resource/mcp/oauth`,
     `- MCP Server Card (SEP-2127): ${ORIGINE_SITE}/mcp/server-card`,
     "",
-    "## Tools (15 deterministic read-only MCP tools, derived from live registry)",
+    "## Tools (16 deterministic read-only MCP tools, derived from live registry)",
     "",
     ...outilsLignes,
     "",
@@ -1014,7 +1027,7 @@ function construireLlmsTxt(): string {
     "- [MCP Accès (Admission & OAuth 2.1 Portal)](https://acces.poirierlavoie.ca/): Barreau du Québec admission (`/demande`, CanLII API key optional and required only for `juris`, never for `lois` or `outils`) and `/moi` self-service portal for all 3 connectors.",
     "- [MCP Législation (`lois`)](https://legislation.poirierlavoie.ca/): Official Québec & federal statutes, regulations, court directives, and AMF texts (no CanLII key required).",
     "- [MCP Jurisprudence (`juris`)](https://jurisprudence.poirierlavoie.ca/): Case-law citation verification & CanLII metadata (BYOK CanLII).",
-    `- [MCP Outils (\`outils\`)](${ORIGINE_SITE}/): 15 tools across 6 families — calculators, judicial registries, corporate/GLEIF snapshots, RQA addresses, bijural terminology, Bank of Canada rates, StatCan CPI, and TAL/CMHC rents (no CanLII key required).`,
+    `- [MCP Outils (\`outils\`)](${ORIGINE_SITE}/): 16 tools across 7 families — calculators, Québec action & prescription taxonomy, judicial registries, corporate/GLEIF snapshots, RQA addresses, bijural terminology, Bank of Canada rates, StatCan CPI, and TAL/CMHC rents (no CanLII key required).`,
     `- [Umbrella Plugin Repository](${DEPOT_PLUGIN}) · [Connector Repository](${DEPOT})`,
     "",
   ].join("\n");

@@ -1,0 +1,3348 @@
+{
+  "metadata": {
+    "source": "Taxonomie des actions en justice et délais — Droit québécois (C.c.Q., C.p.c., lois particulières québécoises et fédérales)",
+    "verified_at": "2026-12-04",
+    "table_version": "1.2-mcp"
+  },
+  "regles_transversales_instance": [
+    {
+      "code": "REGLE_INTERRUPTION_SIGNIFICATION_60J",
+      "titre_fr": "Interruption civile — signification dans les 60 jours",
+      "resume_fr": "Le dépôt d'une demande en justice au greffe n'interrompt la prescription que si la demande est signifiée à celui qu'on veut empêcher de prescrire au plus tard dans les 60 jours suivant l'expiration du délai de prescription.",
+      "reference_fr": "art. 2892 C.c.Q.",
+      "delai": "60 jours de l'expiration du délai de prescription",
+      "pistes_lois": [
+        {
+          "law": "ccq",
+          "domain": "core",
+          "articles": ["2892", "2895"],
+          "role": "delai"
+        }
+      ]
+    },
+    {
+      "code": "REGLE_NOTIFICATION_DII_3M",
+      "titre_fr": "Notification de la demande introductive d'instance",
+      "resume_fr": "La demande introductive d'instance doit être notifiée aux autres parties dans les 3 mois de son dépôt au greffe, à défaut de quoi la demande devient caduque (péremption d'instance) à moins d'une prolongation demandée avant l'expiration.",
+      "reference_fr": "art. 107 al. 3 C.p.c.",
+      "delai": "3 mois du dépôt au greffe",
+      "pistes_lois": [
+        {
+          "law": "cpc",
+          "domain": "core",
+          "articles": ["107"],
+          "role": "delai"
+        }
+      ]
+    },
+    {
+      "code": "REGLE_MISE_EN_ETAT_6M_DE_RIGUEUR",
+      "titre_fr": "Mise en état et inscription pour instruction et jugement",
+      "resume_fr": "Le demandeur doit déposer l'inscription pour instruction et jugement dans un délai de rigueur de 6 mois (1 an en matière familiale) à compter de la date de l'acceptation, de l'établissement ou de l'homologation du protocole de l'instance (ou de la date fixée sous le régime simplifié C.Q., art. 535.13 C.p.c.), prorogeable seulement aux conditions strictes de la loi.",
+      "reference_fr": "art. 173, 535.13 C.p.c.",
+      "delai": "6 mois (1 an en matière familiale) — délai de rigueur",
+      "pistes_lois": [
+        {
+          "law": "cpc",
+          "domain": "core",
+          "articles": ["173", "174", "535.13"],
+          "role": "delai"
+        }
+      ]
+    }
+  ],
+  "etiquettes_transversales": [
+    {
+      "code": "TAG_ACTION_COLLECTIVE",
+      "titre_fr": "Action collective",
+      "note_fr": "La demande d'autorisation suspend la prescription en faveur des membres du groupe visés (art. 2908 C.c.Q.; art. 571 s. C.p.c.).",
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2908"], "role": "delai" },
+        { "law": "cpc", "domain": "core", "articles": ["571", "574"], "role": "fondement" }
+      ]
+    },
+    {
+      "code": "TAG_ARBITRAGE",
+      "titre_fr": "Arbitrage / renvoi à l'arbitrage",
+      "note_fr": "Convention d'arbitrage et renvoi d'un litige devant arbitre (art. 2638 s. C.c.Q.; art. 622 s. C.p.c.).",
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2638"], "role": "fondement" },
+        { "law": "cpc", "domain": "core", "articles": ["622"], "role": "fondement" }
+      ]
+    },
+    {
+      "code": "TAG_NON_CONTENTIEUX",
+      "titre_fr": "Matière non contentieuse",
+      "note_fr": "Procédure non contentieuse régie par les art. 302 s. C.p.c. (vérification de testament, tutelle, mandat de protection, bornage amiable, etc.).",
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["302"], "role": "fondement" }
+      ]
+    },
+    {
+      "code": "TAG_RECONVENTION",
+      "titre_fr": "Demande reconventionnelle",
+      "note_fr": "Qualifiée au fond selon sa propre nature; vérifier les règles d'instance (art. 172 C.p.c.) et la défense/exception imprescriptible (art. 2882 C.c.Q.).",
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["172"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2882"], "role": "delai" }
+      ]
+    },
+    {
+      "code": "TAG_PETITES_CREANCES",
+      "titre_fr": "Petites créances (<= 15 000 $)",
+      "note_fr": "Recouvrement devant la Division des petites créances de la Cour du Québec jusqu'à 15 000 $ hors intérêts (art. 536 s. C.p.c.).",
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["536"], "role": "fondement" }
+      ]
+    },
+    {
+      "code": "TAG_DOMMAGES_PUNITIFS",
+      "titre_fr": "Dommages-intérêts punitifs réclamés",
+      "note_fr": "Ne peuvent être accordés que si une disposition législative expresse l'autorise (art. 1621 C.c.Q.; art. 49 al. 2 Charte québécoise; art. 272 L.p.c., art. 976/1899/1968 C.c.Q., etc.).",
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1621"], "role": "fondement" },
+        { "law": "c-12", "domain": "core", "articles": ["49"], "role": "fondement" },
+        { "law": "p-40.1", "domain": "core", "articles": ["272"], "role": "fondement" }
+      ]
+    },
+    {
+      "code": "TAG_COMPETENCE_TAL",
+      "titre_fr": "Compétence exclusive du Tribunal administratif du logement (logement)",
+      "note_fr": "Compétence exclusive du TAL pour les baux de logement visés à l'art. 28 L.T.A.L. : rétractation 10 jours (art. 89), révision 1 mois (art. 90), appel sur permission 30 jours (art. 91-92 L.T.A.L., voir APP-04).",
+      "pistes_lois": [
+        { "law": "t-15.01", "domain": "core", "articles": ["28", "89", "90", "91", "92"], "role": "les_deux" }
+      ]
+    },
+    {
+      "code": "TAG_QUESTION_CONSTITUTIONNELLE",
+      "titre_fr": "Question constitutionnelle (avis au procureur général)",
+      "note_fr": "Avis écrit au procureur général requis au plus tard 30 jours avant la date fixée pour la mise en état ou l'instruction (art. 76-78 C.p.c.).",
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["76", "77", "78"], "role": "delai" }
+      ]
+    },
+    {
+      "code": "TAG_RECOUVREMENT_SIMPLIFIE_CQ",
+      "titre_fr": "Régime simplifié particulier de la Cour du Québec (535.1 s. C.p.c.)",
+      "note_fr": "Applicable aux demandes en Cour du Québec visées par l'art. 35 C.p.c. : aucun protocole; pièces du demandeur 20 jours (535.4); moyens préliminaires 45 jours (+ observations 10 jours, 535.5); exposé sommaire du défendeur 95 jours (535.6); conférence de gestion 110 jours (535.8).",
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["35", "535.1", "535.4", "535.5", "535.6", "535.8"], "role": "les_deux" }
+      ]
+    },
+    {
+      "code": "TAG_PARTIE_PUBLIQUE_OU_MUNICIPALE",
+      "titre_fr": "Partie publique ou municipale",
+      "note_fr": "Déclenche les avis préalables (15 jours LCV art. 585; 60 jours CM art. 1112.1 avec préavis d'au moins 15 jours) et les prescriptions abrégées de 6 mois (585-586 LCV; 1112.1 CM). Rappel : l'action en réparation d'un préjudice corporel demeure régie par les délais du C.c.Q. (art. 2930 C.c.Q.).",
+      "pistes_lois": [
+        { "law": "c-19", "domain": "municipal-environnement", "articles": ["585", "586"], "role": "delai" },
+        { "law": "c-27.1", "domain": "municipal-environnement", "articles": ["1112.1"], "role": "delai" },
+        { "law": "ccq", "domain": "core", "articles": ["2930"], "role": "delai" }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "code": "REC",
+      "titre_fr": "Recouvrement de créances",
+      "fondement_transversal_fr": "Droit du créancier à l'exécution de l'obligation (art. 1590, 1594 C.c.Q.); prescription de principe 3 ans (art. 2925 C.c.Q.).",
+      "note_fr": "Vérifier l'applicabilité du régime simplifié de la Cour du Québec (art. 35, 535.1 s. C.p.c.) ou des petites créances (art. 536 C.p.c.)."
+    },
+    {
+      "code": "CON",
+      "titre_fr": "Contrats : exécution, anéantissement, garanties",
+      "fondement_transversal_fr": "Force obligatoire du contrat (art. 1434 C.c.Q.) et droit à l'exécution (art. 1590 C.c.Q.); non-cumul contractuel/extracontractuel (art. 1458 al. 2 C.c.Q.).",
+      "note_fr": "Attention aux avis de dénonciation de vices cachés dans un délai raisonnable (art. 1739 C.c.Q.)."
+    },
+    {
+      "code": "RCV",
+      "titre_fr": "Responsabilité civile extracontractuelle",
+      "fondement_transversal_fr": "Devoir général de ne pas nuire à autrui (art. 1457 C.c.Q.).",
+      "note_fr": "Régimes exclusifs : accident d'automobile (SAAQ, ADM-09), lésion professionnelle (LATMP, TRV-06), transport (TRN), municipalités (LCV/CM, sauf préjudice corporel art. 2930 C.c.Q.)."
+    },
+    {
+      "code": "RES",
+      "titre_fr": "Restitutions et quasi-contrats",
+      "fondement_transversal_fr": "Autres sources d'obligations (art. 1482-1496 C.c.Q.) et restitution des prestations (art. 1699-1707 C.c.Q.).",
+      "note_fr": "L'enrichissement injustifié revêt un caractère subsidiaire (art. 1494 C.c.Q.)."
+    },
+    {
+      "code": "GAG",
+      "titre_fr": "Protection du gage commun du créancier",
+      "fondement_transversal_fr": "Le patrimoine du débiteur constitue le gage commun de ses créanciers (art. 2644-2646 C.c.Q.).",
+      "note_fr": "Attention à la déchéance d'un an de l'action en inopposabilité (art. 1635 C.c.Q.)."
+    },
+    {
+      "code": "IMM",
+      "titre_fr": "Réel et immobilier",
+      "fondement_transversal_fr": "Droit de propriété, possession et démembrements (Livre IV C.c.Q.); publicité des droits (Livre IX C.c.Q.).",
+      "note_fr": "Distinguer les actions réelles immobilières (compétence territoriale art. 42 al. 2 C.p.c.) et consulter le Registre foncier."
+    },
+    {
+      "code": "CST",
+      "titre_fr": "Construction",
+      "fondement_transversal_fr": "Contrat d'entreprise ou de service portant sur un ouvrage immobilier (art. 2098 s., 2117-2124 C.c.Q.) et hypothèque légale (art. 2724(2°), 2726-2728 C.c.Q.).",
+      "note_fr": "Distinguer la garantie de solidité (5 ans), les malfaçons (1 an), la prescription du recours (3 ans) et la déchéance de 30 jours / 6 mois de l'hypothèque légale."
+    },
+    {
+      "code": "COR",
+      "titre_fr": "Corporatif et commercial",
+      "fondement_transversal_fr": "Loi sur les sociétés par actions (RLRQ, c. S-31.1), Loi canadienne sur les sociétés par actions (L.R.C. 1985, ch. C-44) et Code civil du Québec.",
+      "note_fr": "Signaler systématiquement les divergences entre régimes québécois (LSAQ) et fédéral (LCSA), notamment pour la responsabilité des administrateurs."
+    },
+    {
+      "code": "HYP",
+      "titre_fr": "Sûretés et recours hypothécaires",
+      "fondement_transversal_fr": "Hypothèques et exercice des droits hypothécaires (art. 2660 s., 2748-2797 C.c.Q.).",
+      "note_fr": "Droit accessoire à l'obligation garantie : l'hypothèque s'éteint avec l'obligation (art. 2797 C.c.Q.)."
+    },
+    {
+      "code": "FAI",
+      "titre_fr": "Faillite et insolvabilité (fédéral)",
+      "fondement_transversal_fr": "Loi sur la faillite et l'insolvabilité (L.R.C. 1985, ch. B-3) et Loi sur les arrangements avec les créanciers des compagnies (L.R.C. 1985, ch. C-36).",
+      "note_fr": "Les appels en matière de faillite obéissent au délai de 10 jours (art. 193 LFI; art. 30-31 Règles générales sur la faillite — voir APP-05)."
+    },
+    {
+      "code": "FAM",
+      "titre_fr": "Familial",
+      "fondement_transversal_fr": "Loi sur le divorce (L.R.C. 1985, ch. 3 (2e suppl.)) et Livre deuxième du Code civil du Québec.",
+      "note_fr": "FAM-01 à FAM-07 relèvent du droit familial (hors périmètre du greffon droit-civil-quebecois, sauf triage d'échéance à l'ouverture ou lettre de non-engagement). FAM-08 (conjoints de fait — enrichissement injustifié) relève du droit civil."
+    },
+    {
+      "code": "SUC",
+      "titre_fr": "Successions et personnes",
+      "fondement_transversal_fr": "Livre premier (Des personnes) et Livre troisième (Des successions) du Code civil du Québec.",
+      "note_fr": "Plusieurs demandes non contentieuses suivent les art. 302 s. C.p.c.; attention à la déchéance de 6 mois pour la survie de l'obligation alimentaire (art. 684-685 C.c.Q.)."
+    },
+    {
+      "code": "DEC",
+      "titre_fr": "Déclaratoire, homologation, reconnaissance",
+      "fondement_transversal_fr": "Jugement déclaratoire (art. 142 C.p.c.), homologation de transaction ou sentence arbitrale, reconnaissance de décisions étrangères (Livre X C.c.Q.).",
+      "note_fr": "La prescription suit généralement le droit sous-jacent, sous réserve de déchéances expresses (sentence arbitrale : 3 mois, art. 648 C.p.c.)."
+    },
+    {
+      "code": "CJP",
+      "titre_fr": "Contrôle judiciaire et pourvois",
+      "fondement_transversal_fr": "Pouvoir général de surveillance et de contrôle de la Cour supérieure (art. 34, 529-531 C.p.c.).",
+      "note_fr": "Le délai raisonnable du contrôle judiciaire (art. 529 al. 3 C.p.c.) est usuellement apprécié autour de 30 jours en l'absence de délai statutaire spécial."
+    },
+    {
+      "code": "INJ",
+      "titre_fr": "Injonctions et mesures provisionnelles",
+      "fondement_transversal_fr": "Pouvoirs d'injonction, saisie avant jugement, séquestre et ordonnances de sauvegarde (art. 49, 158, 509-524 C.p.c.).",
+      "note_fr": "La prescription suit le droit substantiel protégé; l'urgence procédurale constitue la contrainte immédiate."
+    },
+    {
+      "code": "EXE",
+      "titre_fr": "Exécution et post-jugement",
+      "fondement_transversal_fr": "Exécution des jugements, oppositions et pourvoi en rétractation (Livres III et VIII C.p.c.; art. 2924 C.c.Q.).",
+      "note_fr": "Le pourvoi en rétractation comporte deux délais de rigueur cumulatifs de 30 jours et un plafond de 6 mois (art. 347 C.p.c.)."
+    },
+    {
+      "code": "TRN",
+      "titre_fr": "Transport et cargaison",
+      "fondement_transversal_fr": "Contrat de transport (art. 2030 s. C.c.Q.), droit maritime canadien (LRMM) et transport aérien (LTA).",
+      "note_fr": "Vigilance élevée sur les avis préalables (art. 2050 C.c.Q.) et les courts délais statutaires et conventionnels en subrogation d'assureurs."
+    },
+    {
+      "code": "ADM",
+      "titre_fr": "Recours administratifs et statutaires",
+      "fondement_transversal_fr": "Lois particulières créant le recours devant les tribunaux administratifs ou cours compétentes (LJA, LAF, LIR, LFM, LAI, LPRP, LAA, Loi P-9.2.1, LAJ).",
+      "note_fr": "Délais courts souvent qualifiés de rigueur mais fréquemment relevables selon les critères propres de chaque loi (motifs raisonnables, motifs sérieux et légitimes, impossibilité d'agir)."
+    },
+    {
+      "code": "TRV",
+      "titre_fr": "Travail et emploi",
+      "fondement_transversal_fr": "Loi sur les normes du travail (LNT), Code du travail (CT), LATMP, LITAT et Code canadien du travail (CCT).",
+      "note_fr": "Délais très courts (30 ou 45 jours) à contrôler immédiatement dès l'ouverture; vérifier le pouvoir de prolongation du TAT (art. 15 LITAT)."
+    },
+    {
+      "code": "APP",
+      "titre_fr": "Appels et pourvois",
+      "fondement_transversal_fr": "Droits d'appel et délais d'appel en matière civile (C.p.c.), fédérale (LCF, Loi sur la Cour suprême), statutaire (LTAL, LAI, LPRP, LJA), faillite (LFI) et pénale (C.p.p.).",
+      "note_fr": "Délais de rigueur emportant généralement déchéance (art. 363 C.p.c.); ouvrir comme mandat distinct dès la réception du jugement. APP-06 et APP-07 hors périmètre litige civil sauf triage."
+    }
+  ],
+  "recours": [
+    {
+      "code": "REC-01",
+      "categorie": "REC",
+      "intitule_fr": "Action sur compte (biens vendus, services rendus)",
+      "mots_cles": ["action sur compte", "facture impayée", "biens vendus", "services rendus", "recouvrement", "compte courant", "account stated", "unpaid invoice", "sale of goods"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1590 C.c.Q. (droit à l'exécution); vente : 1708, 1734 C.c.Q. (paiement du prix); contrat de service : 2098, 2106-2108 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Exigibilité de chaque facture (art. 2931 C.c.Q. pour les prestations périodiques ou successives; chaque facture distincte génère son propre point de départ).",
+      "ref_delai_fr": "2925, 2931 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1590", "1708", "1734", "2098", "2106", "2107", "2108"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2931"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "REC-02",
+      "categorie": "REC",
+      "intitule_fr": "Prêt, reconnaissance de dette",
+      "mots_cles": ["prêt", "reconnaissance de dette", "billet privé", "prêt à demande", "loan", "acknowledgment of debt", "demand loan"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2314, 2327 s. C.c.Q. (obligations de l'emprunteur); 1590 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "À l'échéance du terme convenu; pour un prêt à demande sans terme, la prescription peut courir dès la formation du prêt selon les termes et la jurisprudence (art. 2880 C.c.Q.).",
+      "ref_delai_fr": "2925, 2880 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1590", "2314", "2327", "2328", "2329", "2330"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2880", "2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "REC-03",
+      "categorie": "REC",
+      "intitule_fr": "Effets de commerce (chèque, billet)",
+      "mots_cles": ["effet de commerce", "chèque", "billet à ordre", "lettre de change", "bill of exchange", "cheque", "promissory note"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "Loi sur les lettres de change (L.R.C. 1985, ch. B-4)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Exigibilité de l'effet; vérifier les formalités de présentation et de protêt de la L.L.C.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ca-b-4", "domain": "core", "articles": ["16", "165", "176"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "REC-04",
+      "categorie": "REC",
+      "intitule_fr": "Cautionnement",
+      "mots_cles": ["cautionnement", "caution", "garant personnel", "suretyship", "guarantee"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2333, 2346 s. C.c.Q. (engagement de la caution)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Défaut du débiteur principal; caractère accessoire du cautionnement (l'interruption contre le débiteur principal ou la caution solidaire obéit aux art. 2897-2900 C.c.Q.).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2333", "2346", "2347", "2353"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2897", "2900", "2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "REC-05",
+      "categorie": "REC",
+      "intitule_fr": "Loyers et charges (bail commercial)",
+      "mots_cles": ["loyer commercial", "bail commercial", "charges locatives", "loyer impayé", "commercial lease", "unpaid rent"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1851, 1855 C.c.Q. (obligation de payer le loyer); sanctions : 1863 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Chaque échéance mensuelle ou périodique du loyer et des charges (art. 2931 C.c.Q.).",
+      "ref_delai_fr": "2931 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1851", "1855", "1863"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2931"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "REC-06",
+      "categorie": "REC",
+      "intitule_fr": "Honoraires professionnels",
+      "mots_cles": ["honoraires professionnels", "facture avocat", "mandat", "contrat de service", "professional fees", "retainer"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2098, 2106-2108 C.c.Q. (contrat de service); mandat : 2130, 2134 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Exigibilité de la note d'honoraires ou fin du mandat/service selon les modalités de facturation.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2098", "2106", "2107", "2108", "2130", "2134"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-01",
+      "categorie": "CON",
+      "intitule_fr": "Exécution en nature",
+      "mots_cles": ["exécution en nature", "specific performance", "inexécution contractuelle", "obligation de faire"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1590, 1601 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Défaut d'exécuter l'obligation; vérifier si une mise en demeure préalable est exigée (art. 1594-1597 C.c.Q.).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1434", "1590", "1594", "1601"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-02",
+      "categorie": "CON",
+      "intitule_fr": "Dommages-intérêts contractuels",
+      "mots_cles": ["dommages contractuels", "responsabilité contractuelle", "breach of contract", "contractual damages", "non-cumul"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1458 C.c.Q.; 1607 s. C.c.Q. (évaluation : 1611-1613 C.c.Q.)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Manifestation du préjudice (art. 2926 C.c.Q.) et non-cumul avec la responsabilité extracontractuelle entre cocontractants (art. 1458 al. 2 C.c.Q.).",
+      "ref_delai_fr": "2925, 2926 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1458", "1607", "1611", "1612", "1613"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2926"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-03",
+      "categorie": "CON",
+      "intitule_fr": "Résolution / résiliation de contrat",
+      "mots_cles": ["résolution", "résiliation", "anéantissement du contrat", "resolution", "resiliation", "termination of contract"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "1604-1606 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Défaut d'exécution substantiel; emporte restitution des prestations le cas échéant (art. 1606, 1699 s. C.c.Q.).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1604", "1605", "1606"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-04",
+      "categorie": "CON",
+      "intitule_fr": "Nullité (vices de consentement, capacité)",
+      "mots_cles": ["nullité", "vice de consentement", "dol", "erreur", "crainte", "lésion", "nullity", "fraud", "error", "fear"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "1398-1408 C.c.Q. (erreur, dol, crainte, lésion); 1416-1422 C.c.Q. (régime des nullités)",
+      "delai_resume_fr": "3 ans (prescription); imprescriptible par exception (moyen de défense)",
+      "delai_types": ["prescription", "imprescriptible"],
+      "point_depart_et_pieges_fr": "Connaissance de la cause de nullité; pour la crainte, à compter de sa cessation (art. 2927 C.c.Q.). Le droit d'opposer la nullité en défense est imprescriptible (art. 2882 C.c.Q.).",
+      "ref_delai_fr": "2927, 2882 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1398", "1400", "1401", "1402", "1405", "1407", "1416", "1422"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2882", "2927"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-05",
+      "categorie": "CON",
+      "intitule_fr": "Réduction de l'obligation / du prix",
+      "mots_cles": ["réduction du prix", "réduction d'obligation", "diminution du prix", "reduction of price", "diminution of price"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "1604 al. 3 C.c.Q.; dol : 1407-1408 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Connaissance du défaut, du manquement ou du dol (art. 2925, 2927 C.c.Q.).",
+      "ref_delai_fr": "2925, 2927 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1407", "1408", "1604"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2927"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-06",
+      "categorie": "CON",
+      "intitule_fr": "Passation de titre (action mixte)",
+      "mots_cles": ["passation de titre", "promesse d'achat", "promesse de vente", "action mixte", "action in execution of title", "promise to purchase"],
+      "nature": "mixte",
+      "fondement_regime": "contractuel",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "1710-1712 C.c.Q. (promesse de vente)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Refus de signer l'acte de vente; vérifier l'offre réelle et la consignation du prix exigibles avant l'introduction ou selon les circonstances.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1710", "1711", "1712"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-07",
+      "categorie": "CON",
+      "intitule_fr": "Vices cachés (garantie de qualité)",
+      "mots_cles": ["vice caché", "garantie de qualité", "dénonciation écrite", "délai raisonnable", "latent defect", "hidden defect", "warranty of quality", "1726", "1739"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1726-1731 C.c.Q.; dommages : 1728 C.c.Q.; consommation : 38, 53 L.p.c.",
+      "delai_resume_fr": "3 ans (prescription) + dénonciation écrite dans un délai raisonnable (avis préalable)",
+      "delai_types": ["prescription", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Découverte graduelle ou appréciable du vice (art. 2925, 2926 C.c.Q.); dénonciation écrite au vendeur dans un délai raisonnable dès la découverte (art. 1739 C.c.Q.), sauf connaissance/dol du vendeur ou urgence.",
+      "ref_delai_fr": "1739, 2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1726", "1728", "1729", "1730", "1731", "1739"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2926"], "role": "delai" },
+        { "law": "p-40.1", "domain": "core", "articles": ["38", "53"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-08",
+      "categorie": "CON",
+      "intitule_fr": "Bail commercial (éviction, résiliation, renouvellement)",
+      "mots_cles": ["bail commercial", "éviction", "résiliation de bail", "renouvellement", "commercial lease", "eviction"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "variable",
+      "ref_fondement_fr": "1851, 1854-1863 C.c.Q. (obligations et sanctions)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Selon le droit invoqué (manquement, trouble de jouissance, exercice d'une option de renouvellement).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1851", "1854", "1858", "1863"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-09",
+      "categorie": "CON",
+      "intitule_fr": "Assurance — réclamation d'indemnité",
+      "mots_cles": ["assurance", "indemnité d'assurance", "sinistre", "assureur", "avis de sinistre", "insurance claim", "indemnity"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2389 C.c.Q. (contrat); 2463-2464 C.c.Q. (obligation de payer l'indemnité)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Naissance du droit d'action (souvent refus de l'assureur ou expiration du délai de paiement de 60 jours de l'art. 2473 C.c.Q., ou selon le type d'assurance); avis de sinistre à vérifier selon les délais de la police et art. 2470-2471 C.c.Q.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2389", "2463", "2464", "2470", "2473"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CON-10",
+      "categorie": "CON",
+      "intitule_fr": "Action directe contre l'assureur du responsable",
+      "mots_cles": ["action directe", "assureur de responsabilité", "tiers lésé", "direct action against insurer", "liability insurer"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2500-2501 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Suit le régime et le délai du recours du tiers lésé contre l'assuré responsable.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2500", "2501"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2926"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-01",
+      "categorie": "RCV",
+      "intitule_fr": "Préjudice corporel",
+      "mots_cles": ["préjudice corporel", "blessures corporelles", "dommage corporel", "bodily injury", "personal injury", "2930"],
+      "nature": "personnelle",
+      "fondement_regime": "extracontractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1457 C.c.Q.; évaluation : 1607, 1611 s., 1614-1615 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription); avis préalables et courts délais inopposables (art. 2930 C.c.Q.)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Première manifestation appréciable du préjudice (art. 2926 C.c.Q.). En vertu de l'art. 2930 C.c.Q., aucun avis municipal ni délai plus court ne fait échec au Livre VIII (attention toutefois aux régimes exclusifs : SAAQ, LATMP).",
+      "ref_delai_fr": "2926, 2930 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1457", "1607", "1611", "1614", "1615"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2926", "2930"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-02",
+      "categorie": "RCV",
+      "intitule_fr": "Préjudice corporel — acte criminel / violences",
+      "mots_cles": ["acte criminel", "violence sexuelle", "violence enfance", "violence conjugale", "imprescriptible", "2926.1", "sexual assault", "criminal act"],
+      "nature": "personnelle",
+      "fondement_regime": "extracontractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1457 C.c.Q.",
+      "delai_resume_fr": "10 ans (prescription); imprescriptible (violence sexuelle, violence subie pendant l'enfance, violence conjugale); 3 ans du décès de l'auteur ou de la victime (sous peine de déchéance)",
+      "delai_types": ["prescription", "imprescriptible", "decheance"],
+      "point_depart_et_pieges_fr": "Connaissance que le préjudice est attribuable à l'acte (art. 2926.1 al. 1 C.c.Q.). Attention au piège du décès : 3 ans du décès de l'auteur (contre sa succession, sauf faute propre/commettant) ou du décès de la victime, sous peine de déchéance (art. 2926.1 al. 2 C.c.Q.). Aide étatique : voir ADM-10 (IVAC).",
+      "ref_delai_fr": "2926.1 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1457"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2926.1", "2930"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-03",
+      "categorie": "RCV",
+      "intitule_fr": "Préjudice matériel",
+      "mots_cles": ["préjudice matériel", "dommage matériel", "municipalité", "avis 15 jours", "avis 60 jours", "property damage", "municipal notice"],
+      "nature": "personnelle",
+      "fondement_regime": "extracontractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1457 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription de principe); municipalités : 6 mois + avis préalable 15 jours (LCV) ou 60 jours avec préavis de 15 jours (CM)",
+      "delai_types": ["prescription", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Municipalités — deux régimes distincts : Loi sur les cités et villes : avis écrit dans les 15 jours + délai d'attente de 15 jours + action dans les 6 mois (art. 585 LCV; autres fautes ou illégalités : 6 mois, art. 586 LCV); Code municipal : avis dans les 60 jours et au moins 15 jours avant l'action + action dans les 6 mois (art. 1112.1 CM).",
+      "ref_delai_fr": "2925 C.c.Q.; 585-586 LCV; 1112.1 CM",
+      "regimes_calendrier_suggere": ["qc_prescription", "qc_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1457"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2926"], "role": "delai" },
+        { "law": "c-19", "domain": "municipal-environnement", "articles": ["585", "586"], "role": "delai" },
+        { "law": "c-27.1", "domain": "municipal-environnement", "articles": ["1112.1"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-04",
+      "categorie": "RCV",
+      "intitule_fr": "Préjudice moral / psychologique",
+      "mots_cles": ["préjudice moral", "dommage moral", "préjudice psychologique", "charte québécoise", "moral damages", "psychological injury"],
+      "nature": "personnelle",
+      "fondement_regime": "extracontractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1457 C.c.Q.; 49 Charte des droits et libertés de la personne",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Manifestation du préjudice (art. 2926 C.c.Q.); vérifier si le préjudice découle plutôt d'une atteinte à la réputation (1 an, art. 2929 C.c.Q.).",
+      "ref_delai_fr": "2926 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1457"], "role": "fondement" },
+        { "law": "c-12", "domain": "core", "articles": ["49"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2926"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-05",
+      "categorie": "RCV",
+      "intitule_fr": "Diffamation (atteinte à la réputation)",
+      "mots_cles": ["diffamation", "atteinte à la réputation", "libelle", "média", "journal", "defamation", "libel", "reputation", "2929"],
+      "nature": "personnelle",
+      "fondement_regime": "extracontractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1457, 3 et 35 C.c.Q.; 4-5 et 49 Charte québécoise",
+      "delai_resume_fr": "1 an (prescription); média/journal : 3 mois + avis préalable de 3 jours ouvrables",
+      "delai_types": ["prescription", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Connaissance de l'atteinte (art. 2929 C.c.Q.); pour les journaux régis par la Loi sur la presse : 3 mois de la publication ou de sa connaissance (max 1 an de la publication), avec avis préalable de 3 jours ouvrables; la courte prescription suppose le respect des formalités par le journal.",
+      "ref_delai_fr": "2929 C.c.Q.; art. 2-3 Loi sur la presse (RLRQ, c. P-19)",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["3", "35", "1457"], "role": "fondement" },
+        { "law": "c-12", "domain": "core", "articles": ["4", "5", "49"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2929"], "role": "delai" }
+      ],
+      "hors_corpus_lois": ["Loi sur la presse (RLRQ, c. P-19), art. 2-3"],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-06",
+      "categorie": "RCV",
+      "intitule_fr": "Vie privée, renseignements personnels",
+      "mots_cles": ["vie privée", "renseignements personnels", "fuite de données", "privacy", "personal information", "LPRP"],
+      "nature": "personnelle",
+      "fondement_regime": "extracontractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "3, 35-41, 1457 C.c.Q.; 5, 49 Charte québécoise; recours statutaires : LPRP (secteur privé)",
+      "delai_resume_fr": "3 ans (prescription); 1 an si l'atteinte porte sur la réputation",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Connaissance de l'atteinte ou manifestation du préjudice; distinguer soigneusement l'atteinte à la vie privée (3 ans, art. 2925) de l'atteinte à la réputation (1 an, art. 2929).",
+      "ref_delai_fr": "2925, 2929 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["3", "35", "36", "37", "1457"], "role": "fondement" },
+        { "law": "c-12", "domain": "core", "articles": ["5", "49"], "role": "fondement" },
+        { "law": "p-39.1", "domain": "core", "articles": ["93.1"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2929"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-07",
+      "categorie": "RCV",
+      "intitule_fr": "Responsabilité professionnelle",
+      "mots_cles": ["responsabilité professionnelle", "faute professionnelle", "médecin", "avocat", "ingénieur", "comptable", "professional liability", "malpractice"],
+      "nature": "personnelle",
+      "fondement_regime": "mixte_ou_variable",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1458 C.c.Q. (client) / 1457 C.c.Q. (tiers); service : 2100 C.c.Q.; mandat : 2138 s. C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Manifestation du préjudice et connaissance des faits générateurs (art. 2926 C.c.Q.); en responsabilité médicale, vérifier RCV-01/02.",
+      "ref_delai_fr": "2925, 2926 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1457", "1458", "2100", "2138"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2926"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-08",
+      "categorie": "RCV",
+      "intitule_fr": "Produits — fabricant / vendeur spécialisé",
+      "mots_cles": ["responsabilité du fabricant", "défaut de sécurité", "produit défectueux", "product liability", "manufacturer"],
+      "nature": "personnelle",
+      "fondement_regime": "mixte_ou_variable",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1468-1469, 1473 C.c.Q.; chaîne contractuelle : 1730 C.c.Q.; consommation : 53 L.p.c.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Découverte du défaut de sécurité ou manifestation du préjudice.",
+      "ref_delai_fr": "2925, 2926 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1468", "1469", "1473", "1730"], "role": "fondement" },
+        { "law": "p-40.1", "domain": "core", "articles": ["53"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2926"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-09",
+      "categorie": "RCV",
+      "intitule_fr": "Fait d'autrui, fait des biens, animaux, ruine du bâtiment",
+      "mots_cles": ["fait d'autrui", "fait autonome du bien", "animal", "ruine du bâtiment", "préposé", "gardien", "vicarious liability", "thing", "building ruin"],
+      "nature": "personnelle",
+      "fondement_regime": "extracontractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1459-1467 C.c.Q. (sièges spécifiques : 1459-1460, 1463, 1465-1467)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Fait générateur / manifestation du préjudice (art. 2925-2926 C.c.Q.); présomptions de faute ou de responsabilité selon le régime.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1459", "1460", "1463", "1465", "1466", "1467"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2926"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-10",
+      "categorie": "RCV",
+      "intitule_fr": "Troubles de voisinage",
+      "mots_cles": ["troubles de voisinage", "inconvénients anormaux", "nuisance", "voisin", "neighbourhood disturbances", "annoyance", "976"],
+      "nature": "personnelle",
+      "fondement_regime": "extracontractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "976 C.c.Q. (sans faute); 1457 C.c.Q. (avec faute)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Préjudice continu : renaissance du droit d'action au jour le jour pour les troubles subis dans les 3 dernières années précédant l'action.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["976", "1457"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RCV-11",
+      "categorie": "RCV",
+      "intitule_fr": "Abus de procédure",
+      "mots_cles": ["abus de procédure", "procédure abusive", "quérulence", "honoraires extrajudiciaires", "abuse of procedure"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "51-54 C.p.c.; 6-7 et 1457 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Généralement à compter de la fin de l'instance abusive lorsque l'abus n'est pas déjà tranché dans la même instance.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["51", "52", "53", "54"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["6", "7", "1457"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RES-01",
+      "categorie": "RES",
+      "intitule_fr": "Réception de l'indu",
+      "mots_cles": ["réception de l'indu", "paiement par erreur", "paiement indu", "receipt of a thing not due", "undue payment"],
+      "nature": "personnelle",
+      "fondement_regime": "quasi_contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1491-1492 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Date du paiement ou de la découverte de son caractère indu / de l'erreur.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1491", "1492"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RES-02",
+      "categorie": "RES",
+      "intitule_fr": "Enrichissement injustifié",
+      "mots_cles": ["enrichissement injustifié", "enrichissement sans cause", "unjust enrichment", "conjoints de fait"],
+      "nature": "personnelle",
+      "fondement_regime": "quasi_contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1493-1496 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Caractère subsidiaire (art. 1494 C.c.Q. — irrecevable s'il existe un autre recours, même prescrit); entre conjoints de fait, court généralement de la fin de la vie commune.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1493", "1494", "1495", "1496"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RES-03",
+      "categorie": "RES",
+      "intitule_fr": "Gestion d'affaires",
+      "mots_cles": ["gestion d'affaires", "gérant d'affaires", "management of the business of another", "negotiorum gestio"],
+      "nature": "personnelle",
+      "fondement_regime": "quasi_contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1482-1490 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Exigibilité des remboursements ou connaissance du préjudice résultant de la gestion (art. 2925 C.c.Q.).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1482", "1486", "1490"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "RES-04",
+      "categorie": "RES",
+      "intitule_fr": "Restitution des prestations",
+      "mots_cles": ["restitution des prestations", "restitution", "nullité", "résolution", "restitution of prestations"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1699-1707 C.c.Q.",
+      "delai_resume_fr": "Accessoire à l'anéantissement de l'acte (suit le recours principal)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Accessoire à l'action en nullité ou en résolution/résiliation du contrat; vérifier les règles sur la restitution en nature vs par équivalent (art. 1700-1701 C.c.Q.).",
+      "ref_delai_fr": "Suit le recours principal",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1699", "1700", "1701", "1707"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "GAG-01",
+      "categorie": "GAG",
+      "intitule_fr": "Action oblique",
+      "mots_cles": ["action oblique", "gage commun", "subrogatory action", "oblique action", "1627"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "variable",
+      "ref_fondement_fr": "1627-1630 C.c.Q.",
+      "delai_resume_fr": "Suit le délai du droit du débiteur exercé par le créancier",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Le créancier exerce le droit au nom et pour le compte du débiteur négligent : soumis aux mêmes exceptions et délais que l'action directe du débiteur (art. 1630 C.c.Q.).",
+      "ref_delai_fr": "Suit le droit exercé (1627-1630 C.c.Q.)",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1627", "1628", "1629", "1630", "2644"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "GAG-02",
+      "categorie": "GAG",
+      "intitule_fr": "Action en inopposabilité (paulienne)",
+      "mots_cles": ["action paulienne", "inopposabilité", "fraude aux droits des créanciers", "paulian action", "1631", "1635"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "1631-1634 C.c.Q.",
+      "delai_resume_fr": "1 an (déchéance stricte — art. 1635 C.c.Q.)",
+      "delai_types": ["decheance"],
+      "point_depart_et_pieges_fr": "Délai de déchéance (soulevé d'office par le tribunal, art. 2878 C.c.Q.) d'un an à compter de la connaissance du préjudice; si intentée par le syndic de faillite pour la masse des créanciers : 1 an à compter de la nomination du syndic (art. 1635 C.c.Q.).",
+      "ref_delai_fr": "1635 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription", "qc_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1631", "1632", "1633", "1634"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["1635", "2878"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "GAG-03",
+      "categorie": "GAG",
+      "intitule_fr": "Simulation / action en déclaration de simulation",
+      "mots_cles": ["simulation", "contre-lettre", "acte apparent", "counter letter", "simulation", "1451"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "1451-1452 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Connaissance de la simulation par le tiers qui s'en prévaut (ou pour les parties selon le droit invoqué).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1451", "1452"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-01",
+      "categorie": "IMM",
+      "intitule_fr": "Revendication du droit de propriété",
+      "mots_cles": ["revendication", "propriété", "bien meuble", "immeuble", "revendication", "ownership"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "912, 953 C.c.Q.",
+      "delai_resume_fr": "Imprescriptible (droit de propriété)",
+      "delai_types": ["imprescriptible"],
+      "point_depart_et_pieges_fr": "Limite pratique : le droit peut se perdre par la prescription acquisitive d'un tiers possesseur (10 ans pour un immeuble, 3 ans pour un meuble, art. 2917-2919 C.c.Q.).",
+      "ref_delai_fr": "2918 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["912", "953"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2917", "2918", "2919"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-02",
+      "categorie": "IMM",
+      "intitule_fr": "Servitudes (confessoire, négatoire, extinction)",
+      "mots_cles": ["servitude", "droit de passage", "confessoire", "négatoire", "non-usage", "servitude", "easement", "right of way"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "1177 s. C.c.Q.; extinction : 1191 C.c.Q.",
+      "delai_resume_fr": "10 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Extinction de la servitude par le non-usage pendant 10 ans (art. 1191(4°), 2923 C.c.Q.).",
+      "ref_delai_fr": "2923, 1191 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1177", "1181", "1191"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["2923"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-03",
+      "categorie": "IMM",
+      "intitule_fr": "Bornage",
+      "mots_cles": ["bornage", "limites de propriété", "arpenteur-géomètre", "boundary determination", "bornage"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "978 C.c.Q.; 466 s. C.p.c.",
+      "delai_resume_fr": "Imprescriptible",
+      "delai_types": ["imprescriptible"],
+      "point_depart_et_pieges_fr": "Le bornage est imprescriptible entre fonds contigus; vérifier la prescription acquisitive éventuelle sur la parcelle contestée.",
+      "ref_delai_fr": "978 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["978"], "role": "fondement" },
+        { "law": "cpc", "domain": "core", "articles": ["466", "469"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-04",
+      "categorie": "IMM",
+      "intitule_fr": "Action possessoire (possesseur troublé)",
+      "mots_cles": ["action possessoire", "possesseur troublé", "trouble de possession", "possessory action", "929"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "912, 928-929 C.c.Q.",
+      "delai_resume_fr": "1 an (déchéance — art. 929 C.c.Q.)",
+      "delai_types": ["decheance"],
+      "point_depart_et_pieges_fr": "1 an à compter du trouble ou de la dépossession; exige une possession paisible d'au moins un an avant le trouble (art. 929 C.c.Q.).",
+      "ref_delai_fr": "929 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription", "qc_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["912", "928", "929"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-05",
+      "categorie": "IMM",
+      "intitule_fr": "Empiètement / accession",
+      "mots_cles": ["empiètement", "accession immobilière", "construction sur le fonds d'autrui", "encroachment", "accession", "992"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "variable",
+      "ref_fondement_fr": "954-964 C.c.Q. (accession); 992 C.c.Q. (empiètement)",
+      "delai_resume_fr": "Variable (revendication imprescriptible vs indemnité 3 ans vs prescription acquisitive 10 ans)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Distinguer la bonne ou mauvaise foi du constructeur, l'empiètement considérable ou non (art. 992 C.c.Q.), l'indemnité et la prescription acquisitive de 10 ans.",
+      "ref_delai_fr": "955-964, 992, 2918 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["954", "955", "958", "959", "992"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2918", "2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-06",
+      "categorie": "IMM",
+      "intitule_fr": "Prescription acquisitive (demande en acquisition)",
+      "mots_cles": ["prescription acquisitive", "usucapion", "possession utile", "acquisitive prescription", "2918"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "2910-2920 C.c.Q.",
+      "delai_resume_fr": "Possession de 10 ans (immeuble) ou 3 ans (meuble)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Pour l'immeuble immatriculé au Registre foncier, un jugement est requis pour opérer l'acquisition et permettre l'inscription (art. 2918 C.c.Q.).",
+      "ref_delai_fr": "2917, 2918, 2919 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2910", "2917", "2918", "2919", "2920"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-07",
+      "categorie": "IMM",
+      "intitule_fr": "Copropriété — annulation ou modification de décision d'assemblée",
+      "mots_cles": ["copropriété", "syndicat de copropriétaires", "assemblée des copropriétaires", "annulation de décision", "condominium", "divided co-ownership", "1103"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "1103 C.c.Q.",
+      "delai_resume_fr": "90 jours (déchéance — art. 1103 C.c.Q.)",
+      "delai_types": ["decheance"],
+      "point_depart_et_pieges_fr": "90 jours à compter de l'assemblée des copropriétaires, à peine de déchéance (art. 1103 C.c.Q.).",
+      "ref_delai_fr": "1103 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription", "qc_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1103"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-08",
+      "categorie": "IMM",
+      "intitule_fr": "Fin d'indivision — partage, licitation",
+      "mots_cles": ["indivision", "partage", "licitation", "copropriété indivise", "undivided co-ownership", "partition", "1030"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "1030, 1032 C.c.Q.; succession : 836 s. C.c.Q.",
+      "delai_resume_fr": "Imprescriptible durant l'indivision (sauf convention d'indivision, max 30 ans, art. 1013)",
+      "delai_types": ["imprescriptible"],
+      "point_depart_et_pieges_fr": "Nul n'est tenu de demeurer dans l'indivision (art. 1030 C.c.Q.); vérifier l'existence d'une convention de report du partage ou de droits de préemption.",
+      "ref_delai_fr": "1030 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["836", "1013", "1030", "1032"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-09",
+      "categorie": "IMM",
+      "intitule_fr": "Expropriation (contestation) et expropriation déguisée",
+      "mots_cles": ["expropriation", "expropriation déguisée", "radiation avis d'expropriation", "expropriation", "disguised expropriation", "E-25"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "variable",
+      "ref_fondement_fr": "952 C.c.Q.; 16-18 Loi concernant l'expropriation (RLRQ, c. E-25)",
+      "delai_resume_fr": "Contestation du droit d'exproprier et radiation de l'avis : 30 jours de la date de l'expropriation (art. 17 E-25); expropriation déguisée : atteinte continue / 3 ans (2925 C.c.Q.)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue", "prescription"],
+      "point_depart_et_pieges_fr": "Loi concernant l'expropriation (RLRQ, c. E-25) : demande à la Cour supérieure dans les 30 jours suivant la date de l'expropriation pour contester le droit d'exproprier et demander la radiation (art. 17; n'opère pas sursis sans ordonnance). Dommages pour transfert inscrit en contravention de l'art. 16 : 6 mois.",
+      "ref_delai_fr": "16, 17 Loi concernant l'expropriation (RLRQ, c. E-25); 2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_cpc", "qc_prescription"],
+      "pistes_lois": [
+        { "law": "e-25", "domain": "municipal-environnement", "articles": ["16", "17", "18"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["952", "2925"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "IMM-10",
+      "categorie": "IMM",
+      "intitule_fr": "Radiation d'inscription (registre foncier)",
+      "mots_cles": ["radiation", "registre foncier", "hypothèque illégale", "inscription sans droit", "cancellation of registration", "land register", "3063"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "3057, 3063 C.c.Q.",
+      "delai_resume_fr": "Suit l'existence ou l'extinction du droit publié (imprescriptible tant que l'inscription sans droit subsiste)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Vérifier l'inscription au Registre foncier du Québec et le droit sous-jacent (ex. : radiation d'hypothèque légale expirée après 6 mois sous art. 2727 C.c.Q.).",
+      "ref_delai_fr": "3057, 3063 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["3057", "3063"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CST-01",
+      "categorie": "CST",
+      "intitule_fr": "Perte de l'ouvrage (solidité — construction)",
+      "mots_cles": ["perte de l'ouvrage", "solidité", "construction", "entrepreneur", "architecte", "ingénieur", "loss of the work", "2118"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2118 C.c.Q. (responsabilité légale; exonérations : 2119 C.c.Q.)",
+      "delai_resume_fr": "Garantie de 5 ans suivant la fin des travaux + prescription de 3 ans de l'action dès la manifestation",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "La perte doit survenir dans les 5 ans suivant la fin des travaux; l'action se prescrit ensuite par 3 ans à compter de la manifestation du vice ou de la perte (art. 2118, 2925-2926 C.c.Q.).",
+      "ref_delai_fr": "2118, 2925, 2926 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2118", "2119"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["2925", "2926"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CST-02",
+      "categorie": "CST",
+      "intitule_fr": "Malfaçons (construction)",
+      "mots_cles": ["malfaçons", "défauts de construction", "réception de l'ouvrage", "poor workmanship", "defects", "2120"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2120 C.c.Q.",
+      "delai_resume_fr": "Garantie de 1 an de la réception (malfaçons existantes non apparentes) + prescription de 3 ans de l'action",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Réception avec ou sans réserve (art. 2110-2111 C.c.Q.); vérifier également le Règlement sur le plan de garantie des bâtiments résidentiels neufs (RLRQ, c. B-1.1, r. 8) le cas échéant.",
+      "ref_delai_fr": "2120, 2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2110", "2111", "2120"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CST-03",
+      "categorie": "CST",
+      "intitule_fr": "Réclamations de chantier (extras, retards)",
+      "mots_cles": ["réclamation de chantier", "extras", "avenants", "retards de chantier", "construction claim", "delay claim", "extras"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2098, 2106-2109 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription) + avis contractuels souvent stricts (avis préalable)",
+      "delai_types": ["prescription", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Vérifier impérativement les avis écrits de réclamation, d'extras ou de retard prévus aux devis et contrats (ex. CCDC).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2098", "2106", "2109"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CST-04",
+      "categorie": "CST",
+      "intitule_fr": "Hypothèque légale de la construction",
+      "mots_cles": ["hypothèque légale", "construction", "dénonciation", "préavis d'exercice", "inscription 30 jours", "legal hypothec of construction", "2726", "2727"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "2724(2°), 2726-2728 C.c.Q.; exercice : 2748 s. C.c.Q.",
+      "delai_resume_fr": "Inscription : 30 jours de la fin des travaux; action ou inscription d'un préavis d'exercice : 6 mois de la fin des travaux (déchéance)",
+      "delai_types": ["decheance", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Dénonciation écrite préalable au propriétaire requise pour les sous-traitants sans contrat direct avec le propriétaire (art. 2728 C.c.Q.); conservation stricte dans les 30 jours et 6 mois de la fin des travaux de l'ouvrage entier (art. 2727 C.c.Q.).",
+      "ref_delai_fr": "2727, 2728 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_li", "qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2724", "2726", "2727", "2728", "2748"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CST-05",
+      "categorie": "CST",
+      "intitule_fr": "Cautionnements de chantier (exécution, gages et matériaux)",
+      "mots_cles": ["cautionnement de chantier", "cautionnement d'exécution", "main-d'oeuvre et matériaux", "performance bond", "labour and material bond"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2333 s. C.c.Q.; termes de la police (stipulation pour autrui : 1444 s. C.c.Q.)",
+      "delai_resume_fr": "Délais prévus à la police de cautionnement (avis préalable et déchéance conventionnelle ou statutaire)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Vérifier les conditions d'avis écrit à la caution et à l'entrepreneur général (souvent 120 jours de la fin des travaux ou services) ainsi que le délai d'action prévu au cautionnement (sous réserve de l'art. 2884 C.c.Q.).",
+      "ref_delai_fr": "Selon la police de cautionnement; 2884 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1444", "2333", "2884"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-01",
+      "categorie": "COR",
+      "intitule_fr": "Oppression / redressement (recours pour abus)",
+      "mots_cles": ["oppression", "recours en oppression", "redressement", "abus", "actionnaire minoritaire", "oppression remedy", "450 LSAQ", "241 CBCA"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "variable",
+      "ref_fondement_fr": "450-453 LSAQ; 241 LCSA",
+      "delai_resume_fr": "3 ans (prescription, art. 2925 C.c.Q.); exception imprescriptible si reconnaissance du droit de propriété sur les actions",
+      "delai_types": ["prescription", "imprescriptible"],
+      "point_depart_et_pieges_fr": "Exception jurisprudentielle : imprescriptible lorsque la demande vise uniquement la reconnaissance de la qualité d'actionnaire ou du droit de propriété sur des actions (art. 912, 953, 2918 C.c.Q.), par opposition aux conclusions réparatrices ou pécuniaires assujetties à la prescription triennale (art. 2925 C.c.Q.).",
+      "ref_delai_fr": "2925, 2918 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "s-31.1", "domain": "core", "articles": ["450", "451", "452", "453"], "role": "fondement" },
+        { "law": "ca-c-44", "domain": "core", "articles": ["241"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["912", "953", "2918", "2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-02",
+      "categorie": "COR",
+      "intitule_fr": "Action dérivée (pour le compte de la société)",
+      "mots_cles": ["action dérivée", "autorisation préalable", "compte de la société", "derivative action", "445 LSAQ", "239 CBCA"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "variable",
+      "ref_fondement_fr": "445-449 LSAQ; 239-240 LCSA",
+      "delai_resume_fr": "Suit le droit de la société exercé (préavis et autorisation judiciaire préalable requis)",
+      "delai_types": ["variable_ou_accessoire", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Requiert un préavis au conseil d'administration (14 jours minimum sous LSAQ/LCSA) et l'autorisation préalable du tribunal.",
+      "ref_delai_fr": "Suit le droit exercé; 445-446 LSAQ; 239 LCSA",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "s-31.1", "domain": "core", "articles": ["445", "446", "447", "448", "449"], "role": "fondement" },
+        { "law": "ca-c-44", "domain": "core", "articles": ["239", "240"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-03",
+      "categorie": "COR",
+      "intitule_fr": "Conventions d'actionnaires (rachat, évaluation)",
+      "mots_cles": ["convention d'actionnaires", "convention unanime", "rachat d'actions", "shareholders agreement", "unanimous shareholder agreement"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "variable",
+      "ref_fondement_fr": "1434 C.c.Q.; convention unanime : 213-214 LSAQ; 146 LCSA",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Défaut d'exécuter ou exigibilité selon les clauses de rachat/évaluation de la convention (avis et délais contractuels d'option à vérifier).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1434"], "role": "fondement" },
+        { "law": "s-31.1", "domain": "core", "articles": ["213", "214"], "role": "fondement" },
+        { "law": "ca-c-44", "domain": "core", "articles": ["146"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-04",
+      "categorie": "COR",
+      "intitule_fr": "Nullité de résolutions; rectification de registres et livres",
+      "mots_cles": ["rectification des livres", "registres corporatifs", "nullité de résolution", "élection administrateur", "rectification of records", "456 LSAQ", "243 CBCA"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "450 s. LSAQ (redressement); 454-455 LSAQ (élection); 456-457 LSAQ (rectification des livres); 458-459 LSAQ (correction d'irrégularités); 243 LCSA",
+      "delai_resume_fr": "Diligence raisonnable / 3 ans selon la nature de la demande (art. 2925 C.c.Q.)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Agir avec diligence; distinguer la contestation d'élection d'administrateur (454-455 LSAQ), la rectification des livres (456-457 LSAQ / 243 LCSA) et l'oppression (450 LSAQ).",
+      "ref_delai_fr": "2925 C.c.Q.; 454-459 LSAQ; 243 LCSA",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "s-31.1", "domain": "core", "articles": ["454", "455", "456", "457", "458", "459"], "role": "fondement" },
+        { "law": "ca-c-44", "domain": "core", "articles": ["243"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-05",
+      "categorie": "COR",
+      "intitule_fr": "Liquidation / dissolution judiciaire",
+      "mots_cles": ["dissolution judiciaire", "liquidation", "juste et équitable", "judicial dissolution", "liquidation", "463 LSAQ", "214 CBCA"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "461-464 LSAQ; 214 LCSA",
+      "delai_resume_fr": "Situation continue / aucun délai fixe (sous réserve d'oppression ou de faits anciens)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Vérifier l'ordonnance de liquidation préalable obligatoire lorsque la société a des biens ou des obligations (art. 464 al. 2 LSAQ).",
+      "ref_delai_fr": "461-464 LSAQ; 214 LCSA",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "s-31.1", "domain": "core", "articles": ["461", "462", "463", "464"], "role": "fondement" },
+        { "law": "ca-c-44", "domain": "core", "articles": ["214"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-06",
+      "categorie": "COR",
+      "intitule_fr": "Responsabilité des administrateurs — salaires impayés",
+      "mots_cles": ["administrateur", "salaires impayés", "responsabilité des administrateurs", "director liability", "unpaid wages", "154 LSAQ", "119 CBCA"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "154 LSAQ; 119 LCSA",
+      "delai_resume_fr": "QC : 3 ans (prescription), mais poursuite préalable de la société dans 1 an; Féd. : durant le mandat ou 2 ans de la cessation (déchéance), mais poursuite préalable de la société dans 6 mois",
+      "delai_types": ["prescription", "decheance"],
+      "point_depart_et_pieges_fr": "Deux conditions préalables distinctes — piège fréquent : sous 154 LSAQ (max 6 mois de salaire), la société doit être poursuivie dans 1 an de l'exigibilité (avec bref d'exécution rapporté insatisfait ou faillite/liquidation); sous 119(2)-(3) LCSA, la société doit être poursuivie dans les 6 mois de l'échéance de la créance et l'administrateur poursuivi durant son mandat ou dans les 2 ans de sa cessation.",
+      "ref_delai_fr": "154 LSAQ + 2925 C.c.Q.; 119(2)-(3) LCSA",
+      "regimes_calendrier_suggere": ["qc_prescription", "ca_li"],
+      "pistes_lois": [
+        { "law": "s-31.1", "domain": "core", "articles": ["154"], "role": "les_deux" },
+        { "law": "ca-c-44", "domain": "core", "articles": ["119"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-07",
+      "categorie": "COR",
+      "intitule_fr": "Non-concurrence, non-sollicitation, secrets commerciaux",
+      "mots_cles": ["non-concurrence", "non-sollicitation", "secret commercial", "loyauté", "non-competition", "non-solicitation", "trade secret", "2089"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2088-2089, 2095 C.c.Q. (emploi); 1434 C.c.Q. (clauses); secret commercial : 1612 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription) + injonction urgente",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Manquement à l'obligation; vérifier la validité stricte de la clause de non-concurrence en contrat d'emploi (art. 2089 C.c.Q.) et la perte du droit d'invoquer la clause en cas de congédiement sans motif sérieux (art. 2095 C.c.Q.).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1434", "1612", "2088", "2089", "2095"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-08",
+      "categorie": "COR",
+      "intitule_fr": "Concurrence déloyale",
+      "mots_cles": ["concurrence déloyale", "détournement", "substitution", "unfair competition", "passing off", "7 Trademarks Act"],
+      "nature": "personnelle",
+      "fondement_regime": "extracontractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1457 C.c.Q.; 7 Loi sur les marques de commerce (L.R.C. 1985, ch. T-13)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Fait générateur / manifestation du préjudice; si l'acte se répète, chaque nouvel acte ouvre une prescription distincte.",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1457"], "role": "fondement" },
+        { "law": "ca-t-13", "domain": "propriete-intellectuelle", "articles": ["7"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-09",
+      "categorie": "COR",
+      "intitule_fr": "Vente d'entreprise (garanties, ajustements de prix)",
+      "mots_cles": ["vente d'entreprise", "acquisition", "déclarations et garanties", "clause de survie", "business sale", "representations and warranties", "2884"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1434 C.c.Q.; garanties du vendeur : 1716-1733 C.c.Q.",
+      "delai_resume_fr": "3 ans (prescription) ou clause contractuelle de survie (qualification débattue sous art. 2884 C.c.Q.)",
+      "delai_types": ["prescription", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Attention à l'art. 2884 C.c.Q. qui prohibe de convenir d'un délai de prescription autre que celui prévu par la loi : distinguer clause de survie d'une déclaration (délai de garantie/avis) vs abréviation illicite du délai d'action.",
+      "ref_delai_fr": "2884, 2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1434", "1716", "1726", "2884", "2925"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-10",
+      "categorie": "COR",
+      "intitule_fr": "Responsabilité des administrateurs — résolutions illicites (actions, dividendes, rachats)",
+      "mots_cles": ["résolutions illicites", "dividende illégal", "rachat d'actions", "administrateurs", "unlawful dividend", "director liability", "156 LSAQ", "118 CBCA"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "155-156 LSAQ; 118 LCSA",
+      "delai_resume_fr": "QC : 3 ans de la résolution (art. 2925 C.c.Q.); Féd. : 2 ans de la résolution (art. 118(7) LCSA)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Divergence provinciale/fédérale marquée : 3 ans au Québec (2925 C.c.Q.) contre 2 ans à compter de la date de la résolution au fédéral (art. 118(7) LCSA).",
+      "ref_delai_fr": "2925 C.c.Q.; 118(7) LCSA",
+      "regimes_calendrier_suggere": ["qc_prescription", "ca_li"],
+      "pistes_lois": [
+        { "law": "s-31.1", "domain": "core", "articles": ["155", "156"], "role": "fondement" },
+        { "law": "ca-c-44", "domain": "core", "articles": ["118"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "COR-11",
+      "categorie": "COR",
+      "intitule_fr": "Dissidence — droit de rachat de l'actionnaire",
+      "mots_cles": ["dissidence", "droit au rachat", "juste valeur", "actionnaire dissident", "dissent right", "appraisal remedy", "380 LSAQ", "190 CBCA"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "372 s., 380-382 LSAQ; 190 LCSA",
+      "delai_resume_fr": "QC : confirmation dans les 30 jours de la réception de l'avis de rachat (380, 382 LSAQ); Féd. : séquence de 20 jours / 30 jours / 50 jours (+ 20 jours) (190 LCSA)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Séquence stricte à vérifier étape par étape : sous la LSAQ, défaut de confirmer dans les 30 jours = présomption de renonciation (art. 380); sous l'art. 190 LCSA, opposition écrite avant/pendant l'assemblée (190(5)), demande de paiement 20 jours (190(7)), envoi des certificats 30 jours (190(8)) et requête en fixation de juste valeur (190(15)-(16)).",
+      "ref_delai_fr": "380-382 LSAQ; 190(5)-(16) LCSA",
+      "regimes_calendrier_suggere": ["qc_li", "ca_li"],
+      "pistes_lois": [
+        { "law": "s-31.1", "domain": "core", "articles": ["372", "378", "380", "381", "382"], "role": "les_deux" },
+        { "law": "ca-c-44", "domain": "core", "articles": ["190"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "HYP-01",
+      "categorie": "HYP",
+      "intitule_fr": "Préavis d'exercice et délaissement hypothécaire",
+      "mots_cles": ["préavis d'exercice", "délaissement", "recours hypothécaire", "prior notice", "forced surrender", "2758"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "2748, 2757 s. C.c.Q.; délaissement : 2763 s. C.c.Q.",
+      "delai_resume_fr": "Délais préalables de délaissement : 20 jours (meuble), 60 jours (immeuble), 10 jours (entreprise selon le cas)",
+      "delai_types": ["avis_prealable"],
+      "point_depart_et_pieges_fr": "Calculé à compter de l'inscription du préavis au registre approprié et de sa signification; vérifier le caractère d'ordre public de la protection du débiteur.",
+      "ref_delai_fr": "2758 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2748", "2757", "2758", "2763"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "HYP-02",
+      "categorie": "HYP",
+      "intitule_fr": "Prise en paiement",
+      "mots_cles": ["prise en paiement", "recours hypothécaire", "taking in payment", "2778"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "2778-2783 C.c.Q.",
+      "delai_resume_fr": "Respect du préavis d'exercice (2758 C.c.Q.); éteint l'obligation (2782)",
+      "delai_types": ["avis_prealable"],
+      "point_depart_et_pieges_fr": "Autorisation judiciaire requise si le débiteur a acquitté au moins la moitié (50 %) de l'obligation garantie à la date d'inscription du préavis (art. 2778 C.c.Q.).",
+      "ref_delai_fr": "2758, 2778 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2758", "2778", "2779", "2782", "2783"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "HYP-03",
+      "categorie": "HYP",
+      "intitule_fr": "Vente sous contrôle de justice / par le créancier",
+      "mots_cles": ["vente sous contrôle de justice", "vente par le créancier", "sale under judicial authority", "sale by creditor", "2784", "2791"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "2784-2790 C.c.Q. (par le créancier); 2791-2794 C.c.Q. (sous contrôle de justice)",
+      "delai_resume_fr": "Après expiration du préavis d'exercice (2758 C.c.Q.) et délaissement",
+      "delai_types": ["avis_prealable"],
+      "point_depart_et_pieges_fr": "La vente par le créancier exige que le bien soit affecté aux activités d'une entreprise (art. 2784 C.c.Q.).",
+      "ref_delai_fr": "2758, 2784-2794 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2758", "2784", "2791", "2794"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "HYP-04",
+      "categorie": "HYP",
+      "intitule_fr": "Prise de possession à des fins d'administration",
+      "mots_cles": ["prise de possession", "administration", "hypothèque", "taking possession for purposes of administration", "2773"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "2773-2777 C.c.Q.",
+      "delai_resume_fr": "Après expiration du préavis (2758 C.c.Q.), réservé aux biens d'entreprise",
+      "delai_types": ["avis_prealable"],
+      "point_depart_et_pieges_fr": "Réservé au créancier détenant une hypothèque sur les biens d'une entreprise (art. 2773 C.c.Q.).",
+      "ref_delai_fr": "2758, 2773 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2758", "2773", "2774", "2777"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "HYP-05",
+      "categorie": "HYP",
+      "intitule_fr": "Action personnelle sur la créance garantie",
+      "mots_cles": ["action personnelle hypothèque", "créance garantie", "extinction de l'hypothèque", "personal action secured debt", "2797"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1590 C.c.Q. + titre de créance (ex. prêt : 2314 C.c.Q.)",
+      "delai_resume_fr": "3 ans (prescription); l'hypothèque s'éteint avec l'obligation garantie (art. 2797 C.c.Q.)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Exigibilité de la créance (déchéance du terme le cas échéant); la prescription de la créance entraîne l'extinction accessoire de l'hypothèque (art. 2797 C.c.Q.).",
+      "ref_delai_fr": "2925, 2797 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1590", "2314", "2797"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAI-01",
+      "categorie": "FAI",
+      "intitule_fr": "Requête en ordonnance de faillite",
+      "mots_cles": ["ordonnance de faillite", "faillite forcée", "acte de faillite", "bankruptcy order", "act of bankruptcy", "43 LFI"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "42-43 Loi sur la faillite et l'insolvabilité (LFI)",
+      "delai_resume_fr": "Acte de faillite commis dans les 6 mois précédant le dépôt de la requête",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Exige une créance d'au moins 1 000 $ non garantie et un acte de faillite (art. 42 LFI) dans les 6 mois précédents (art. 43(1) LFI).",
+      "ref_delai_fr": "43(1) LFI",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-b-3", "domain": "core", "articles": ["42", "43"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAI-02",
+      "categorie": "FAI",
+      "intitule_fr": "Proposition concordataire / avis d'intention",
+      "mots_cles": ["proposition", "avis d'intention", "restructuration", "proposal", "notice of intention", "50.4 LFI"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "50, 50.4, 62 LFI",
+      "delai_resume_fr": "Délais LFI stricts (30 jours de l'avis d'intention pour déposer la proposition, prorogeable par tranches <= 45 j jusqu'à 5 mois en sus)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Le non-dépôt dans le délai de 30 jours (ou prorogation avant expiration) emporte faillite présumée (art. 50.4(8) LFI).",
+      "ref_delai_fr": "50.4 LFI",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-b-3", "domain": "core", "articles": ["50", "50.4", "62"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAI-03",
+      "categorie": "FAI",
+      "intitule_fr": "Arrangement sous la LACC",
+      "mots_cles": ["LACC", "arrangement", "restructuration", "CCAA", "arrangement", "suspension"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "4-6, 11 Loi sur les arrangements avec les créanciers des compagnies (LACC)",
+      "delai_resume_fr": "Ordonnance initiale et suspensions judiciaires fixées par la Cour supérieure (max initial 10 jours, art. 11.02 LACC)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Seuil de dettes de 5 M$ pour accéder au régime de la LACC.",
+      "ref_delai_fr": "11.02 LACC",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-c-36", "domain": "core", "articles": ["4", "5", "6", "11", "11.02"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAI-04",
+      "categorie": "FAI",
+      "intitule_fr": "Nomination d'un séquestre (LFI)",
+      "mots_cles": ["séquestre", "faillite", "garantie", "receiver", "interim receiver", "243 LFI"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "243 LFI",
+      "delai_resume_fr": "Préavis préalable d'intention de mettre à exécution une garantie requis le cas échéant (10 jours, art. 244 LFI)",
+      "delai_types": ["avis_prealable"],
+      "point_depart_et_pieges_fr": "Vérifier l'articulation entre le préavis fédéral de 10 jours (art. 244 LFI) et les préavis hypothécaires du C.c.Q. (art. 2758).",
+      "ref_delai_fr": "243, 244 LFI",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-b-3", "domain": "core", "articles": ["243", "244"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAI-05",
+      "categorie": "FAI",
+      "intitule_fr": "Recours du syndic (préférences, opérations sous-évaluées)",
+      "mots_cles": ["traitement préférentiel", "opération sous-évaluée", "syndic", "transfer at undervalue", "preference", "95 LFI", "96 LFI"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "95-96 LFI; alternative provinciale : 1631 C.c.Q.",
+      "delai_resume_fr": "Périodes suspectes : 3 ou 12 mois (préférences, art. 95); 1 an ou 5 ans (opérations sous-évaluées, art. 96); recours paulien du syndic : 1 an de sa nomination (1635 C.c.Q.)",
+      "delai_types": ["prescription", "decheance"],
+      "point_depart_et_pieges_fr": "Distinguer les périodes suspectes antérieures à l'ouverture de la faillite (art. 95-96 LFI) de la déchéance d'un an du recours paulien provincial à compter de la nomination du syndic (art. 1635 C.c.Q.).",
+      "ref_delai_fr": "95-96 LFI; 1635, 2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["ca_li", "qc_prescription"],
+      "pistes_lois": [
+        { "law": "ca-b-3", "domain": "core", "articles": ["95", "96"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["1631", "1635", "2925"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAI-06",
+      "categorie": "FAI",
+      "intitule_fr": "Réclamations prouvables, libération et dettes exclues",
+      "mots_cles": ["dette exclue", "fraude faillite", "réclamation prouvable", "appel de rejet de preuve", "non-dischargeable debt", "178 LFI", "135 LFI"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "121-124, 135 (réclamations); 178 (dettes non libérées) LFI",
+      "delai_resume_fr": "Appel du rejet d'une preuve de réclamation par le syndic : 30 jours de la signification/avis de rejet (art. 135(4) LFI)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Le rejet par le syndic devient définitif à l'expiration du délai de 30 jours à moins d'appel au tribunal (art. 135(4) LFI).",
+      "ref_delai_fr": "135(4) LFI",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-b-3", "domain": "core", "articles": ["121", "135", "178"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAI-07",
+      "categorie": "FAI",
+      "intitule_fr": "Libération d'office du failli / opposition à libération",
+      "mots_cles": ["libération du failli", "opposition à libération", "failli", "discharge of bankrupt", "168.1 LFI", "173 LFI"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "168.1, 170, 173 LFI (motifs d'opposition)",
+      "delai_resume_fr": "1re faillite : 9 mois (21 mois si versements art. 68); récidive : 24 mois (36 mois) — l'opposition du créancier doit précéder ces échéances",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "L'avis d'opposition du créancier doit être transmis avant la date prévue de libération automatique (art. 168.1 LFI).",
+      "ref_delai_fr": "168.1 LFI",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-b-3", "domain": "core", "articles": ["168.1", "170", "173"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAM-01",
+      "categorie": "FAM",
+      "intitule_fr": "Divorce, séparation de corps, dissolution d'union civile",
+      "mots_cles": ["divorce", "séparation de corps", "union civile", "divorce", "legal separation", "civil union"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "8 Loi sur le divorce; 493 s., 521.12 s. C.c.Q.",
+      "delai_resume_fr": "Imprescriptible (aucun délai extinctif)",
+      "delai_types": ["imprescriptible"],
+      "point_depart_et_pieges_fr": "Hors périmètre rédactionnel du greffon civil/commercial; appel en matière de divorce : voir APP-06 (30 jours, art. 21 Loi sur le divorce).",
+      "ref_delai_fr": "8 Loi sur le divorce; 493 s. C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ca-d-3.4", "domain": "core", "articles": ["8"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["493", "521.12"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": true,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAM-02",
+      "categorie": "FAM",
+      "intitule_fr": "Autorité parentale, garde et temps parental",
+      "mots_cles": ["garde d'enfant", "temps parental", "autorité parentale", "parenting time", "parental authority"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "597-612 C.c.Q.; ordonnances parentales : 16 s. Loi sur le divorce",
+      "delai_resume_fr": "En tout temps (intérêt de l'enfant, art. 33 C.c.Q.)",
+      "delai_types": ["imprescriptible"],
+      "point_depart_et_pieges_fr": "Hors périmètre rédactionnel du greffon civil/commercial; révisable en tout temps en fonction de l'intérêt de l'enfant.",
+      "ref_delai_fr": "33, 597-612 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["33", "597", "605"], "role": "fondement" },
+        { "law": "ca-d-3.4", "domain": "core", "articles": ["16"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": true,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAM-03",
+      "categorie": "FAM",
+      "intitule_fr": "Aliments et pension alimentaire",
+      "mots_cles": ["pension alimentaire", "aliments", "arrérages", "child support", "spousal support", "arrears"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "585 s. C.c.Q.; époux : 15.1-15.2 Loi sur le divorce",
+      "delai_resume_fr": "Demande en tout temps; arrérages d'aliments : 3 ans (prescription, art. 2931 C.c.Q.)",
+      "delai_types": ["imprescriptible", "prescription"],
+      "point_depart_et_pieges_fr": "Hors périmètre rédactionnel du greffon civil/commercial; les arrérages échus se prescrivent par 3 ans à chaque échéance (art. 2931 C.c.Q.).",
+      "ref_delai_fr": "2931 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["585", "587"], "role": "fondement" },
+        { "law": "ca-d-3.4", "domain": "core", "articles": ["15.1", "15.2"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2931"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": true,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAM-04",
+      "categorie": "FAM",
+      "intitule_fr": "Patrimoine familial, régimes matrimoniaux",
+      "mots_cles": ["patrimoine familial", "régime matrimonial", "société d'acquêts", "family patrimony", "matrimonial regime"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "414-426 C.c.Q. (patrimoine); 431 s. (régimes); 448 s. (société d'acquêts)",
+      "delai_resume_fr": "Accessoire à la demande de divorce, séparation ou dissolution / 3 ans (partage, art. 2925)",
+      "delai_types": ["variable_ou_accessoire", "prescription"],
+      "point_depart_et_pieges_fr": "Hors périmètre rédactionnel du greffon civil/commercial; la renonciation au partage s'inscrit au RDPRM dans l'année suivant l'ouverture du droit au partage (art. 423 C.c.Q.).",
+      "ref_delai_fr": "423, 2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["414", "423", "431", "448", "2925"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": true,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAM-05",
+      "categorie": "FAM",
+      "intitule_fr": "Prestation compensatoire (en cas de décès)",
+      "mots_cles": ["prestation compensatoire", "décès du conjoint", "compensatory allowance", "2928"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "427-430 C.c.Q.",
+      "delai_resume_fr": "1 an du décès (prescription — art. 2928 C.c.Q.)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Hors périmètre rédactionnel du greffon civil/commercial; en cas de décès du conjoint, le délai est abrégé à 1 an du décès (art. 2928 C.c.Q.).",
+      "ref_delai_fr": "2928 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["427", "428", "430"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2928"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": true,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAM-06",
+      "categorie": "FAM",
+      "intitule_fr": "Union parentale (régime en vigueur depuis le 30 juin 2025)",
+      "mots_cles": ["union parentale", "patrimoine d'union parentale", "parental union", "parental union patrimony", "521.20", "521.27"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "521.20-521.43 C.c.Q. (union parentale, résidence familiale, patrimoine d'union parentale et prestation compensatoire)",
+      "delai_resume_fr": "Attribution meubles/résidence : 120 jours de la fin de l'union (521.27); inscription RDPRM de la renonciation au partage : 1 an de la fin de l'union (521.41); nullité convention majeur protégé : 1 an (521.32); partage / prestation compensatoire : 3 ans (2925)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue", "prescription"],
+      "point_depart_et_pieges_fr": "Hors périmètre rédactionnel du greffon civil/commercial; mesures de protection de la résidence familiale maintenues 120 jours (art. 521.24), demandes d'attribution au plus tard 120 jours après la fin de l'union (art. 521.27) et retrait sans effet rétroactif au-delà de 90 jours du début de l'union (art. 521.33).",
+      "ref_delai_fr": "521.24, 521.27, 521.32, 521.41, 2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["521.20", "521.24", "521.27", "521.32", "521.33", "521.34", "521.41", "521.43"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": true,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAM-07",
+      "categorie": "FAM",
+      "intitule_fr": "Filiation",
+      "mots_cles": ["filiation", "contestation d'état", "procréation assistée", "filiation", "542.32"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "523 s. C.c.Q.; actions : 532 s. C.c.Q.; procréation assistée et GPA : 538 s., 541 s. C.c.Q.",
+      "delai_resume_fr": "Imprescriptible entre vifs; 3 ans du décès de l'enfant ou du parent (art. 542.32 C.c.Q.)",
+      "delai_types": ["imprescriptible", "decheance"],
+      "point_depart_et_pieges_fr": "Hors périmètre rédactionnel du greffon civil/commercial; l'action relative à la filiation est imprescriptible du vivant des intéressés mais soumise au délai de 3 ans suivant le décès de l'enfant ou du parent (art. 542.32 C.c.Q.).",
+      "ref_delai_fr": "542.32 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["523", "532", "538", "541", "542.32"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": true,
+      "arrets_cles": []
+    },
+    {
+      "code": "FAM-08",
+      "categorie": "FAM",
+      "intitule_fr": "Conjoints de fait — enrichissement injustifié",
+      "mots_cles": ["conjoints de fait", "enrichissement injustifié", "vie commune", "de facto spouses", "unjust enrichment"],
+      "nature": "personnelle",
+      "fondement_regime": "quasi_contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "1493-1496 C.c.Q.",
+      "delai_resume_fr": "3 ans de la fin de la vie commune (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Court généralement à compter de la cessation de la vie commune (art. 2880, 2925 C.c.Q.); vérifier si une union parentale s'applique plutôt depuis le 30 juin 2025 (FAM-06).",
+      "ref_delai_fr": "2925, 2880 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["1493", "1494", "1495", "1496"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2880", "2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "SUC-01",
+      "categorie": "SUC",
+      "intitule_fr": "Vérification de testament (non contentieux)",
+      "mots_cles": ["vérification de testament", "testament olographe", "devant témoins", "probate", "verification of will"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "772-773 C.c.Q.; 302 s. C.p.c.",
+      "delai_resume_fr": "Aucun délai fixe (matière non contentieuse)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Le testament notarié n'a pas à être vérifié (art. 772 C.c.Q.).",
+      "ref_delai_fr": "772-773 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["772", "773"], "role": "fondement" },
+        { "law": "cpc", "domain": "core", "articles": ["302"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "SUC-02",
+      "categorie": "SUC",
+      "intitule_fr": "Contestation de testament (captation, incapacité)",
+      "mots_cles": ["contestation de testament", "captation", "incapacité de tester", "annulation de testament", "will contest", "undue influence", "lack of capacity"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "703-711 C.c.Q. (capacité de tester); vices de consentement : 1398 s. C.c.Q.",
+      "delai_resume_fr": "3 ans de la connaissance de la cause de nullité (prescription, art. 2927 C.c.Q.)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Ne court qu'après le décès du testateur et à compter de la connaissance des motifs d'annulation (captation, inaptitude).",
+      "ref_delai_fr": "2927 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["703", "707", "1398", "1401"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2927"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "SUC-03",
+      "categorie": "SUC",
+      "intitule_fr": "Pétition d'hérédité",
+      "mots_cles": ["pétition d'hérédité", "qualité d'héritier", "succession", "petition of inheritance", "626"],
+      "nature": "mixte",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "626-629 C.c.Q.",
+      "delai_resume_fr": "10 ans de l'ouverture de la succession (prescription, art. 626 C.c.Q.)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "10 ans à compter de l'ouverture de la succession ou du jour où s'est ouvert le droit du successible (art. 626 al. 2 C.c.Q.).",
+      "ref_delai_fr": "626 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["626", "627", "628", "629"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "SUC-04",
+      "categorie": "SUC",
+      "intitule_fr": "Option de l'héritier (délibération)",
+      "mots_cles": ["option successorale", "renonciation à succession", "délai pour délibérer", "option of heir", "renunciation", "632"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "630-632 C.c.Q.",
+      "delai_resume_fr": "6 mois (délibération pour accepter ou renoncer, art. 632 C.c.Q.)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "6 mois de l'ouverture du droit; à défaut de renonciation expresse dans le délai (prorogeable), le successible est présumé avoir accepté sauf certaines dispenses (art. 632 al. 2 C.c.Q.).",
+      "ref_delai_fr": "632 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["630", "631", "632"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "SUC-05",
+      "categorie": "SUC",
+      "intitule_fr": "Partage successoral",
+      "mots_cles": ["partage successoral", "indivision successorale", "partition of succession", "836"],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "836-848, 1030 C.c.Q.",
+      "delai_resume_fr": "Imprescriptible durant l'indivision",
+      "delai_types": ["imprescriptible"],
+      "point_depart_et_pieges_fr": "Vérifier l'existence d'un testament ordonnant le maintien de l'indivision (art. 836 al. 2 C.c.Q.).",
+      "ref_delai_fr": "836, 1030 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["836", "838", "848", "1030"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "SUC-06",
+      "categorie": "SUC",
+      "intitule_fr": "Reddition de compte / remplacement ou destitution du liquidateur",
+      "mots_cles": ["liquidateur", "destitution du liquidateur", "remplacement du liquidateur", "reddition de compte", "liquidator", "accounting", "791"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "783 s., 788, 791-792 C.c.Q. (remplacement); 806, 819-822 C.c.Q. (reddition de compte); 1360 s. C.c.Q. (administration du bien d'autrui)",
+      "delai_resume_fr": "3 ans (prescription)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Pour la reddition de compte ou la faute d'administration, 3 ans à compter de la clôture ou de la connaissance des manquements (art. 2925 C.c.Q.).",
+      "ref_delai_fr": "2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["788", "791", "792", "806", "819", "822", "1360"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "SUC-07",
+      "categorie": "SUC",
+      "intitule_fr": "Survie de l'obligation alimentaire (réclamation à la succession)",
+      "mots_cles": ["survie de l'obligation alimentaire", "contribution financière succession", "survival of support obligation", "684", "685"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "684-695 C.c.Q.",
+      "delai_resume_fr": "6 mois du décès (déchéance — art. 685 C.c.Q.)",
+      "delai_types": ["decheance"],
+      "point_depart_et_pieges_fr": "Délai strict de 6 mois suivant le décès du créancier alimentaire ou du débiteur (art. 685 C.c.Q.).",
+      "ref_delai_fr": "684, 685 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription", "qc_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["684", "685", "688", "695"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "SUC-08",
+      "categorie": "SUC",
+      "intitule_fr": "Tutelle au majeur, mandat de protection",
+      "mots_cles": ["tutelle", "mandat de protection", "homologation", "inaptitude", "tutorship", "protection mandate", "2166"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "268 s. C.c.Q. (tutelle); 2166 s. C.c.Q. (homologation du mandat); 302 s. C.p.c.",
+      "delai_resume_fr": "Aucun délai fixe (matière non contentieuse sauf opposition)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Requiert les évaluations médicale et psychosociale de l'inaptitude.",
+      "ref_delai_fr": "268 s., 2166 s. C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["268", "2166", "2167"], "role": "fondement" },
+        { "law": "cpc", "domain": "core", "articles": ["302"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "SUC-09",
+      "categorie": "SUC",
+      "intitule_fr": "Jugement déclaratif de décès",
+      "mots_cles": ["jugement déclaratif de décès", "absence", "personne disparue", "declaratory judgment of death", "92"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "92-96 C.c.Q.",
+      "delai_resume_fr": "7 ans d'absence (ou avant si décès certain, art. 92 C.c.Q.)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "7 ans depuis la disparition (art. 92 al. 1 C.c.Q.), sauf décès tenu pour certain à raison des circonstances (art. 92 al. 2 C.c.Q.).",
+      "ref_delai_fr": "92 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["92", "93", "94", "96"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "DEC-01",
+      "categorie": "DEC",
+      "intitule_fr": "Jugement déclaratoire",
+      "mots_cles": ["jugement déclaratoire", "interprétation contrat", "declaratory judgment", "142 C.p.c."],
+      "nature": "variable",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "142 C.p.c.",
+      "delai_resume_fr": "Suit le droit sous-jacent; le moyen de défense demeure imprescriptible (art. 2882 C.c.Q.)",
+      "delai_types": ["variable_ou_accessoire", "imprescriptible"],
+      "point_depart_et_pieges_fr": "Exige une difficulté réelle et un intérêt actuel à faire déterminer la situation juridique (art. 142 C.p.c.).",
+      "ref_delai_fr": "142 C.p.c.; 2882 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["142"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2882"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "DEC-02",
+      "categorie": "DEC",
+      "intitule_fr": "Homologation de transaction",
+      "mots_cles": ["homologation", "transaction", "entente de règlement", "homologation of transaction", "settlement", "2631", "527"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "2631-2637 C.c.Q.; 527 s. C.p.c.",
+      "delai_resume_fr": "3 ans si inexécution (2925 C.c.Q.); en cours d'instance : avis de présentation >= 5 jours (527 C.p.c.)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "La transaction a entre les parties l'autorité de la chose jugée et est susceptible d'exécution forcée après homologation (art. 2633 C.c.Q.).",
+      "ref_delai_fr": "2633 C.c.Q.; 527 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc", "qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2631", "2633", "2637"], "role": "fondement" },
+        { "law": "cpc", "domain": "core", "articles": ["527", "528"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "DEC-03",
+      "categorie": "DEC",
+      "intitule_fr": "Homologation / annulation de sentence arbitrale",
+      "mots_cles": ["sentence arbitrale", "annulation d'arbitrage", "homologation d'arbitrage", "arbitration award", "annulment", "648 C.p.c."],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "2638-2643 C.c.Q. (convention d'arbitrage); 645-648 C.p.c.",
+      "delai_resume_fr": "Annulation : 3 mois de la réception de la sentence ou de la décision sur demande de rectification (déchéance — art. 648 C.p.c.); homologation : 10 ans (jugement, 2924 C.c.Q.)",
+      "delai_types": ["decheance", "prescription"],
+      "point_depart_et_pieges_fr": "Le délai de 3 mois pour demander l'annulation est de rigueur et emporte déchéance (art. 648 al. 2 C.p.c.), sauf preuve d'impossibilité d'agir ou selon le cas.",
+      "ref_delai_fr": "648 C.p.c.; 2924 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_cpc", "qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2638", "2643"], "role": "fondement" },
+        { "law": "cpc", "domain": "core", "articles": ["645", "646", "647", "648"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "DEC-04",
+      "categorie": "DEC",
+      "intitule_fr": "Reconnaissance et exécution de décision étrangère (exequatur)",
+      "mots_cles": ["décision étrangère", "jugement étranger", "reconnaissance", "exequatur", "foreign judgment", "recognition", "3155", "507"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "3155-3163 C.c.Q.; 507 s. C.p.c.",
+      "delai_resume_fr": "10 ans (prescription — art. 2924 C.c.Q.)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Date où le jugement étranger est devenu définitif et exécutoire au lieu d'origine (vérifier également si la créance ou le jugement d'origine est prescrit dans l'État d'origine).",
+      "ref_delai_fr": "2924 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["3155", "3161", "3163"], "role": "fondement" },
+        { "law": "cpc", "domain": "core", "articles": ["507"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2924"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CJP-01",
+      "categorie": "CJP",
+      "intitule_fr": "Contrôle judiciaire — annulation de décision (évocation, certiorari)",
+      "mots_cles": ["contrôle judiciaire", "évocation", "certiorari", "délai raisonnable", "judicial review", "reasonable time", "529"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "34, 529 al. 1 (2°) C.p.c.",
+      "delai_resume_fr": "Délai raisonnable (repère jurisprudentiel usuel : environ 30 jours, art. 529 al. 3 C.p.c.)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Connaissance ou notification de la décision; apprécier la diligence, la durée du retard et le préjudice causé.",
+      "ref_delai_fr": "529 al. 3 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["34", "529", "530", "531"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CJP-02",
+      "categorie": "CJP",
+      "intitule_fr": "Mandamus (accomplissement d'un devoir)",
+      "mots_cles": ["mandamus", "devoir public", "injonction administrative", "mandamus", "public duty", "529"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "34, 529 al. 1 (3°) C.p.c.",
+      "delai_resume_fr": "Délai raisonnable (art. 529 al. 3 C.p.c.)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Mise en demeure préalable requise en principe avant d'obtenir une ordonnance enjoignant d'accomplir un devoir impératif.",
+      "ref_delai_fr": "529 al. 3 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["34", "529", "530"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CJP-03",
+      "categorie": "CJP",
+      "intitule_fr": "Quo warranto (usurpation de fonction ou de charge)",
+      "mots_cles": ["quo warranto", "usurpation de fonction", "inhabilité", "élu municipal", "quo warranto", "usurpation of office"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "34, 529 al. 1 (4°) C.p.c.",
+      "delai_resume_fr": "Délai raisonnable (art. 529 al. 3 C.p.c.); délais spéciaux en matière municipale",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Vérifier les lois électorales ou municipales sectorielles pour les contestations de charge élective.",
+      "ref_delai_fr": "529 al. 3 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["34", "529", "530"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CJP-04",
+      "categorie": "CJP",
+      "intitule_fr": "Habeas corpus",
+      "mots_cles": ["habeas corpus", "privation de liberté", "détention", "habeas corpus", "detention", "398"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "398 C.p.c.; 24 Charte canadienne des droits et libertés",
+      "delai_resume_fr": "En tout temps (tant que dure la privation de liberté)",
+      "delai_types": ["imprescriptible"],
+      "point_depart_et_pieges_fr": "Traité d'urgence et par préférence devant la Cour supérieure.",
+      "ref_delai_fr": "398 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["398"], "role": "fondement" },
+        { "law": "ca-const-1982", "domain": "core", "articles": ["10", "24"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CJP-05",
+      "categorie": "CJP",
+      "intitule_fr": "Nullité / invalidité de règlements ou d'actes de l'administration",
+      "mots_cles": ["cassation règlement municipal", "nullité règlement", "rôle d'évaluation", "vente pour taxes", "by-law quashing", "municipal nullity", "407 LCV", "692 CM"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "34, 529 al. 1 (1°) C.p.c.",
+      "delai_resume_fr": "Délai raisonnable (529 al. 3 C.p.c.); cassation municipale : 3 mois (692 CM; 407 LCV); nullité rôle d'évaluation : 1 an (172 LFM); annulation vente d'immeuble pour taxes : 1 an (1050 CM)",
+      "delai_types": ["prescription", "decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Distinguer l'action en nullité directe sous l'art. 529(1°) C.p.c. (délai raisonnable sauf excès de compétence radical) des délais statutaires courts en droit municipal (3 mois cassation; 1 an rôle d'évaluation ou vente pour taxes).",
+      "ref_delai_fr": "529 al. 3 C.p.c.; 692 CM; 407 LCV; 172 LFM; 1050 CM",
+      "regimes_calendrier_suggere": ["qc_cpc", "qc_prescription"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["34", "529"], "role": "les_deux" },
+        { "law": "c-19", "domain": "municipal-environnement", "articles": ["407"], "role": "delai" },
+        { "law": "c-27.1", "domain": "municipal-environnement", "articles": ["692", "1050"], "role": "delai" },
+        { "law": "f-2.1", "domain": "municipal-environnement", "articles": ["171", "172"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "CJP-06",
+      "categorie": "CJP",
+      "intitule_fr": "Déclaration d'inconstitutionnalité / d'inopérabilité",
+      "mots_cles": ["inconstitutionnalité", "inopérabilité", "question constitutionnelle", "avis au procureur général", "unconstitutionality", "constitutional notice", "76 C.p.c."],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "declaratoire",
+      "ref_fondement_fr": "529 al. 1 (1°), 76-78 C.p.c.; 52 Loi constitutionnelle de 1982; 52 Charte québécoise",
+      "delai_resume_fr": "Imprescriptible sur la validité constitutionnelle (sous réserve d'avis au procureur général <= 30 jours avant mise en état/instruction, art. 76-78 C.p.c.; les dommages associés suivent la prescription)",
+      "delai_types": ["imprescriptible", "avis_prealable"],
+      "point_depart_et_pieges_fr": "Signifier l'avis prévu aux art. 76-78 C.p.c. au procureur général du Québec (et du Canada le cas échéant) au moins 30 jours avant la mise en état ou l'instruction.",
+      "ref_delai_fr": "76-78 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["76", "77", "78", "529"], "role": "les_deux" },
+        { "law": "ca-const-1982", "domain": "core", "articles": ["52"], "role": "fondement" },
+        { "law": "c-12", "domain": "core", "articles": ["52"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "INJ-01",
+      "categorie": "INJ",
+      "intitule_fr": "Injonction permanente",
+      "mots_cles": ["injonction permanente", "ordonnance de faire", "permanent injunction", "509", "513"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "509, 513 C.p.c.",
+      "delai_resume_fr": "Suit le droit substantiel protégé",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "La demande d'injonction permanente doit être jointe ou liée au recours au fond.",
+      "ref_delai_fr": "Suit le droit substantiel",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["509", "513"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "INJ-02",
+      "categorie": "INJ",
+      "intitule_fr": "Injonction interlocutoire / provisoire (10 jours)",
+      "mots_cles": ["injonction interlocutoire", "injonction provisoire", "urgence", "10 jours", "interlocutory injunction", "provisional injunction", "510"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "510-512 C.p.c.",
+      "delai_resume_fr": "Suit le droit substantiel; durée max de l'injonction provisoire : 10 jours (art. 510 al. 2 C.p.c.)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "L'injonction provisoire ne peut excéder 10 jours (renouvelable); l'urgence constitue le critère déterminant (retard = rejet de la demande provisoire ou interlocutoire).",
+      "ref_delai_fr": "510-512 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["510", "511", "512"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "INJ-03",
+      "categorie": "INJ",
+      "intitule_fr": "Ordonnances exceptionnelles (Anton Piller, Mareva, Norwich)",
+      "mots_cles": ["Mareva", "Anton Piller", "Norwich", "gel d'actifs", "perquisition civile", "Mareva injunction", "Anton Piller order"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "49 C.p.c. (pouvoirs généraux de la Cour supérieure); pouvoirs inhérents (jurisprudence)",
+      "delai_resume_fr": "Suit le droit substantiel; urgence extrême et obligation de divulgation complète ex parte",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "L'omission d'un fait pertinent lors d'une demande ex parte entraîne l'annulation de l'ordonnance; appel et révision soumis aux délais stricts du C.p.c.",
+      "ref_delai_fr": "49 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["49"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "INJ-04",
+      "categorie": "INJ",
+      "intitule_fr": "Saisie avant jugement",
+      "mots_cles": ["saisie avant jugement", "saisie conservatoire", "seizure before judgment", "516", "518"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "516-522 C.p.c.",
+      "delai_resume_fr": "Suit le droit substantiel; demande d'annulation de la saisie par le défendeur dans les 5 jours de la signification du procès-verbal (art. 522 C.p.c.)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Distinguer la saisie de plein droit (art. 516-517) de la saisie avec autorisation préalable du tribunal (art. 518). Contestation de la suffisance/fausseté de la déclaration sous serment dans les 5 jours (art. 522).",
+      "ref_delai_fr": "516-522 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["516", "517", "518", "521", "522"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "INJ-05",
+      "categorie": "INJ",
+      "intitule_fr": "Séquestre judiciaire",
+      "mots_cles": ["séquestre judiciaire", "garde de bien litigieux", "judicial sequestration", "523 C.p.c.", "2305 C.c.Q."],
+      "nature": "reelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "523-524 C.p.c.; 2305 s. C.c.Q.",
+      "delai_resume_fr": "Suit le droit substantiel en litige",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Mesure provisoire relative au bien ou à la chose dont la propriété ou la possession est contestée.",
+      "ref_delai_fr": "523-524 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["523", "524"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2305"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "INJ-06",
+      "categorie": "INJ",
+      "intitule_fr": "Ordonnance de sauvegarde",
+      "mots_cles": ["ordonnance de sauvegarde", "mesure provisoire", "safeguard order", "49", "158"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "49, 158 C.p.c.",
+      "delai_resume_fr": "Accessoire à une instance principale; durée limitée à 6 mois (renouvelable) sous l'art. 158(8°) C.p.c.",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Ne peut se substituer à l'injonction si l'exécution exige les garanties particulières des art. 509 s. C.p.c.",
+      "ref_delai_fr": "158 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["49", "158"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "EXE-01",
+      "categorie": "EXE",
+      "intitule_fr": "Exécution forcée des jugements (saisies)",
+      "mots_cles": ["exécution forcée", "saisie-exécution", "jugement", "titre exécutoire", "execution of judgment", "2924"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "conservatoire_ou_execution",
+      "ref_fondement_fr": "Le jugement (titre exécutoire); 656 s. C.p.c.",
+      "delai_resume_fr": "10 ans (prescription du jugement, art. 2924 al. 1 C.c.Q.); exception : jugement contre le responsable d'un préjudice issu d'une infraction criminelle (RLRQ, c. P-9.2.1) : imprescriptible, mais 3 ans du décès du responsable (art. 2924 al. 2 C.c.Q.)",
+      "delai_types": ["prescription", "imprescriptible"],
+      "point_depart_et_pieges_fr": "Délai d'exécution forcée ordinaire : 10 ans à compter du jugement exécutoire (art. 2924 al. 1); attention au délai de grâce usuel de 10 jours avant exécution (art. 660-661 C.p.c.).",
+      "ref_delai_fr": "2924 al. 1 et 2 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["656", "660", "661"], "role": "fondement" },
+        { "law": "ccq", "domain": "core", "articles": ["2924"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [
+        "Loi visant à aider les personnes victimes d'infractions criminelles et à favoriser leur rétablissement (RLRQ, c. P-9.2.1)"
+      ],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "EXE-02",
+      "categorie": "EXE",
+      "intitule_fr": "Opposition à saisie ou à vente",
+      "mots_cles": ["opposition à saisie", "opposition à vente", "huissier", "opposition to seizure", "735"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "735 s. C.p.c.",
+      "delai_resume_fr": "Délais courts d'exécution : 15 jours de la notification de l'avis d'exécution / procès-verbal (ou 10 jours avant la date fixée pour la vente, art. 736 C.p.c.)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Vérifier impérativement la date de signification du procès-verbal de saisie ou de l'avis de vente par l'huissier (art. 735-736 C.p.c.).",
+      "ref_delai_fr": "735, 736 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["735", "736", "737", "738"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "EXE-03",
+      "categorie": "EXE",
+      "intitule_fr": "Outrage au tribunal",
+      "mots_cles": ["outrage au tribunal", "violation d'injonction", "contempt of court", "57 C.p.c."],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "57-62 C.p.c.",
+      "delai_resume_fr": "Aucun délai fixe (prescription résiduelle ou délai raisonnable selon la nature de la contravention)",
+      "delai_types": ["variable_ou_accessoire"],
+      "point_depart_et_pieges_fr": "Norme de preuve hors de tout doute raisonnable (caractère quasi pénal); ordonnance spéciale de comparaître requise (art. 60 C.p.c.).",
+      "ref_delai_fr": "57-62 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["57", "58", "60", "62"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "EXE-04",
+      "categorie": "EXE",
+      "intitule_fr": "Pourvoi en rétractation de jugement",
+      "mots_cles": ["rétractation de jugement", "jugement par défaut", "tierce opposition", "revocation of judgment", "345", "347"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "345-346 C.p.c. (motifs de rétractation); 349 C.p.c. (tierce opposition)",
+      "delai_resume_fr": "Deux étapes de rigueur : signification dans les 30 jours (connaissance / cessation empêchement), puis présentation dans les 30 jours de la signification; plafond absolu de 6 mois du jugement (art. 347 C.p.c.)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Délai de rigueur à deux étapes (art. 347 C.p.c.) : le tribunal peut relever du défaut de respecter le premier délai de 30 jours ou le plafond de 6 mois seulement si la partie établit qu'elle a été dans l'impossibilité en fait d'agir plus tôt (art. 347 al. 3 C.p.c.).",
+      "ref_delai_fr": "347 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["345", "346", "347", "349"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRN-01",
+      "categorie": "TRN",
+      "intitule_fr": "Transporteur interne de biens",
+      "mots_cles": ["transporteur", "cargaison", "connaissement", "avis 60 jours", "avis 9 mois", "carrier", "cargo", "bill of lading", "2050"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2030 s. C.c.Q. (contrat de transport); responsabilité : 2049-2053 C.c.Q.",
+      "delai_resume_fr": "Avis préalable écrit : 60 jours de la délivrance (ou 9 mois de l'expédition si non délivré), sous peine d'irrecevabilité (art. 2050 C.c.Q.); action : 3 ans (prescription)",
+      "delai_types": ["avis_prealable", "prescription"],
+      "point_depart_et_pieges_fr": "L'art. 2050 C.c.Q. rend irrecevable toute action en dommages contre le transporteur à défaut d'avis écrit de réclamation dans les 60 jours de la délivrance (ou 9 mois de l'expédition si perte totale).",
+      "ref_delai_fr": "2050, 2925 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_li", "qc_prescription"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2030", "2049", "2050", "2053"], "role": "les_deux" },
+        { "law": "ccq", "domain": "core", "articles": ["2925"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRN-02",
+      "categorie": "TRN",
+      "intitule_fr": "Transport maritime de biens (C.c.Q.)",
+      "mots_cles": ["transport maritime", "cargaison maritime", "connaissement maritime", "carriage of goods by water", "2079"],
+      "nature": "personnelle",
+      "fondement_regime": "contractuel",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "2059 s. C.c.Q.; responsabilité : 2067 s. C.c.Q.",
+      "delai_resume_fr": "1 an (art. 2079 C.c.Q.)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Délivrance des biens ou, en cas de perte totale, date à laquelle ils auraient dû être délivrés (art. 2079 C.c.Q.); vérifier également la LRMM / Règles de La Haye-Visby selon le trajet.",
+      "ref_delai_fr": "2079 C.c.Q.",
+      "regimes_calendrier_suggere": ["qc_prescription", "ca_li"],
+      "pistes_lois": [
+        { "law": "ccq", "domain": "core", "articles": ["2059", "2067", "2079"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRN-03",
+      "categorie": "TRN",
+      "intitule_fr": "Passagers et bagages — transport maritime (LRMM)",
+      "mots_cles": ["passager maritime", "bagages", "croisière", "Convention d'Athènes", "LRMM", "maritime passenger", "Athens Convention"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "37 Loi sur la responsabilité en matière maritime (LRMM); ann. 2, art. 3 (Convention d'Athènes)",
+      "delai_resume_fr": "2 ans; plafond absolu de 3 ans (suspension et interruption comprises)",
+      "delai_types": ["prescription", "decheance"],
+      "point_depart_et_pieges_fr": "Débarquement réel ou prévu; décès : nuances (ann. 2, art. 16 LRMM). Loi hors corpus MCP-Legislation : lire directement sur Justice Canada.",
+      "ref_delai_fr": "37 LRMM; ann. 2, art. 16",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [],
+      "hors_corpus_lois": [
+        "Loi sur la responsabilité en matière maritime (L.C. 2001, ch. 6), art. 37 et ann. 2 (Convention d'Athènes)"
+      ],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRN-04",
+      "categorie": "TRN",
+      "intitule_fr": "Abordage — cargaison, décès, blessures (LRMM)",
+      "mots_cles": ["abordage", "collision maritime", "navire", "LRMM", "maritime collision"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "15-17 LRMM (répartition de la responsabilité)",
+      "delai_resume_fr": "2 ans (prorogeable dans certaines circonstances)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Date de la perte, du décès ou des blessures (art. 23 LRMM). Loi hors corpus MCP-Legislation.",
+      "ref_delai_fr": "23 LRMM",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [],
+      "hors_corpus_lois": [
+        "Loi sur la responsabilité en matière maritime (L.C. 2001, ch. 6), art. 15-17, 23"
+      ],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRN-05",
+      "categorie": "TRN",
+      "intitule_fr": "Transport aérien (Varsovie / Montréal)",
+      "mots_cles": ["transport aérien", "vol", "bagages avion", "Convention de Montréal", "Varsovie", "carriage by air", "Montreal Convention", "LTA"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "Loi sur le transport aérien (LTA), ann. I, art. 17-19 (Varsovie) / ann. VI (Montréal), selon le trajet",
+      "delai_resume_fr": "2 ans (généralement traité comme délai de déchéance)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Arrivée à destination, date prévue d'arrivée ou arrêt du transport (art. 29 LTA, ann. I / art. 35 ann. VI); avis écrits très courts pour avarie ou retard des bagages/marchandises (7 / 14 / 21 jours selon ann. VI). Loi hors corpus MCP-Legislation.",
+      "ref_delai_fr": "29 LTA, ann. I; 35 LTA, ann. VI",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [],
+      "hors_corpus_lois": [
+        "Loi sur le transport aérien (L.R.C. (1985), ch. C-26), art. 29 ann. I (Varsovie) et ann. VI (Montréal)"
+      ],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRN-06",
+      "categorie": "TRN",
+      "intitule_fr": "Personnes à charge de la victime (droit maritime)",
+      "mots_cles": ["personnes à charge", "décès maritime", "LRMM", "dependants maritime", "14 LRMM"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "6(1)-(2) LRMM",
+      "delai_resume_fr": "2 ans",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Fait générateur (blessures) ou décès (art. 14 LRMM). Loi hors corpus MCP-Legislation.",
+      "ref_delai_fr": "14 LRMM",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [],
+      "hors_corpus_lois": [
+        "Loi sur la responsabilité en matière maritime (L.C. 2001, ch. 6), art. 6(1)-(2), 14"
+      ],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRN-07",
+      "categorie": "TRN",
+      "intitule_fr": "Droit maritime canadien — recours résiduel",
+      "mots_cles": ["droit maritime canadien", "Cour fédérale", "maritime résiduel", "Canadian maritime law", "22 LCF", "140 LRMM"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "22 Loi sur les Cours fédérales (LCF, compétence); droit maritime canadien",
+      "delai_resume_fr": "3 ans (prescription résiduelle, art. 140 LRMM)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Fait générateur (art. 140 LRMM, lorsque aucun autre délai maritime spécifique ne s'applique); compétence concurrente de la Cour fédérale (art. 22 LCF, domaine 'cours-federales').",
+      "ref_delai_fr": "140 LRMM",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-f-7", "domain": "cours-federales", "articles": ["22"], "role": "fondement" }
+      ],
+      "hors_corpus_lois": [
+        "Loi sur la responsabilité en matière maritime (L.C. 2001, ch. 6), art. 140"
+      ],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-01",
+      "categorie": "ADM",
+      "intitule_fr": "TAQ — recours principal",
+      "mots_cles": ["TAQ", "Tribunal administratif du Québec", "contestation administrative", "affaires sociales", "110 LJA", "106 LJA"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "Loi sectorielle attributive du recours; institution du TAQ : 14 Loi sur la justice administrative (LJA)",
+      "delai_resume_fr": "30 jours (affaires sociales : 60 jours); relevable pour motifs raisonnables (art. 106 LJA)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Notification de la décision ou faits d'ouverture (art. 110 LJA); aucun délai si l'autorité administrative a fait défaut de statuer en révision dans le délai fixé. Le TAQ peut relever une partie du défaut pour motifs raisonnables sans préjudice grave (art. 106 LJA).",
+      "ref_delai_fr": "106, 110 LJA",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "j-3", "domain": "core", "articles": ["14", "106", "110", "111"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-02",
+      "categorie": "ADM",
+      "intitule_fr": "TAQ — révision ou révocation de décision",
+      "mots_cles": ["TAQ révision", "révocation décision TAQ", "fait nouveau", "154 LJA", "155 LJA"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "154-155 LJA",
+      "delai_resume_fr": "Délai raisonnable",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Décision visée ou connaissance du fait nouveau donnant ouverture au recours (art. 155 LJA).",
+      "ref_delai_fr": "155 LJA",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "j-3", "domain": "core", "articles": ["154", "155"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-03",
+      "categorie": "ADM",
+      "intitule_fr": "Fiscal (Québec) — avis d'opposition (Revenu Québec)",
+      "mots_cles": ["Revenu Québec", "opposition fiscale", "avis de cotisation", "LAF", "tax objection", "93.1.1 LAF"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "93.1.1 Loi sur l'administration fiscale (LAF); loi fiscale créant la cotisation",
+      "delai_resume_fr": "90 jours de la date d'envoi de l'avis de cotisation (prorogeable <= 1 an sur conditions)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Date d'envoi de l'avis de cotisation (art. 93.1.1 LAF; demande de prolongation sous 93.1.3 LAF). Loi hors corpus MCP-Legislation.",
+      "ref_delai_fr": "93.1.1 LAF",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [],
+      "hors_corpus_lois": ["Loi sur l'administration fiscale (RLRQ, c. A-6.002), art. 93.1.1"],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-04",
+      "categorie": "ADM",
+      "intitule_fr": "Fiscal (Québec) — contestation à la Cour du Québec",
+      "mots_cles": ["contestation fiscale", "Cour du Québec", "Revenu Québec", "tax appeal", "93.1.10 LAF"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "93.1.10 LAF",
+      "delai_resume_fr": "90 jours de la date d'envoi de la décision sur opposition (prorogeable <= 1 an si impossibilité d'agir)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Ouverture après ratification/nouvelle cotisation ou expiration de 90/180 jours sans décision du ministre; échéance stricte de 90 jours (art. 93.1.10, 93.1.13 LAF). Loi hors corpus MCP-Legislation.",
+      "ref_delai_fr": "93.1.10, 93.1.13 LAF",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [],
+      "hors_corpus_lois": ["Loi sur l'administration fiscale (RLRQ, c. A-6.002), art. 93.1.10, 93.1.13"],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-05",
+      "categorie": "ADM",
+      "intitule_fr": "Fiscal (fédéral) — avis d'opposition (ARC)",
+      "mots_cles": ["impôt fédéral", "ARC", "avis d'opposition", "LIR", "Income Tax Act", "notice of objection", "165 LIR"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "165 Loi de l'impôt sur le revenu (LIR)",
+      "delai_resume_fr": "90 jours de l'envoi de la cotisation (particuliers et successions à taux progressifs : dernier de 1 an de l'échéance de production et 90 jours de l'envoi)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Envoi de l'avis de cotisation (art. 165(1) LIR; demande de prolongation possible dans l'année suivant l'expiration sous 166.1 LIR). Loi hors corpus MCP-Legislation.",
+      "ref_delai_fr": "165(1) LIR",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [],
+      "hors_corpus_lois": ["Loi de l'impôt sur le revenu (L.R.C. (1985), ch. 1 (5e suppl.)), art. 165(1)"],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-06",
+      "categorie": "ADM",
+      "intitule_fr": "Fiscal (fédéral) — appel à la Cour canadienne de l'impôt",
+      "mots_cles": ["Cour canadienne de l'impôt", "CCI", "appel fiscal fédéral", "Tax Court of Canada", "169 LIR"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "169 LIR",
+      "delai_resume_fr": "90 jours de l'avis de ratification ou de nouvelle cotisation (ou après 90 jours sans réponse à l'opposition)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Délai de 90 jours (art. 169(1) LIR; prolongation <= 1 an sous 167 LIR). Loi hors corpus MCP-Legislation.",
+      "ref_delai_fr": "169(1) LIR",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [],
+      "hors_corpus_lois": ["Loi de l'impôt sur le revenu (L.R.C. (1985), ch. 1 (5e suppl.)), art. 169(1)"],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-07",
+      "categorie": "ADM",
+      "intitule_fr": "Fiscalité municipale — rôle d'évaluation foncière",
+      "mots_cles": ["rôle d'évaluation", "évaluation municipale", "taxe foncière", "LFM", "municipal assessment roll", "138.5 LFM", "171 LFM"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "124 s. (révision), 138.5 (TAQ), 171-174 (cassation) Loi sur la fiscalité municipale (LFM)",
+      "delai_resume_fr": "Révision : avant le 1er mai suivant l'entrée en vigueur du rôle; TAQ : avant le 31e jour (art. 138.5); cassation : avant 1er mai / 61e jour (171); nullité 529(1°) C.p.c. : 1 an (172 LFM)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Force majeure : 60 jours de la fin de la situation (art. 138.5 LFM); vérifier la distinction entre demande de révision, recours au TAQ, demande en cassation et pourvoi en contrôle judiciaire (voir aussi CJP-05).",
+      "ref_delai_fr": "124-138.5, 171-172 LFM",
+      "regimes_calendrier_suggere": ["qc_li", "qc_cpc"],
+      "pistes_lois": [
+        { "law": "f-2.1", "domain": "municipal-environnement", "articles": ["124", "138.5", "171", "172"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-08",
+      "categorie": "ADM",
+      "intitule_fr": "Accès à l'information et renseignements personnels (CAI)",
+      "mots_cles": ["CAI", "Commission d'accès à l'information", "accès à l'information", "mésentente", "LAI", "LPRP", "135 LAI", "43 LPRP"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "135 LAI (révision secteur public); 42 LPRP (examen de mésentente secteur privé)",
+      "delai_resume_fr": "30 jours (relevable pour motif raisonnable dans les deux régimes, art. 135 al. 3 LAI et art. 43 LPRP)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Date de la décision, du refus ou de l'expiration du délai de réponse; appels à la Cour du Québec : voir APP-04.",
+      "ref_delai_fr": "135 LAI; 43 LPRP",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "a-2.1", "domain": "core", "articles": ["135"], "role": "les_deux" },
+        { "law": "p-39.1", "domain": "core", "articles": ["42", "43"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-09",
+      "categorie": "ADM",
+      "intitule_fr": "SAAQ — indemnisation (accident d'automobile)",
+      "mots_cles": ["SAAQ", "accident d'automobile", "régime sans égard à la faute", "LAA", "automobile insurance", "no-fault", "11 LAA"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "5 s. Loi sur l'assurance automobile (LAA — droit à l'indemnité sans égard à la faute)",
+      "delai_resume_fr": "Demande d'indemnité : 3 ans (relevable : motifs sérieux et légitimes); révision : 60 jours; contestation au TAQ : 60 jours; non-résident (responsabilité) : 180 jours de la décision",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Régime public exclusif écartant le recours civil pour préjudice corporel causé par une automobile au Québec (art. 83.57 LAA). Révision dans les 60 jours (art. 83.45 LAA) puis contestation au TAQ dans les 60 jours (art. 83.49 LAA).",
+      "ref_delai_fr": "9, 11, 83.45, 83.49 LAA",
+      "regimes_calendrier_suggere": ["qc_li", "qc_prescription"],
+      "pistes_lois": [
+        { "law": "a-25", "domain": "core", "articles": ["5", "9", "11", "83.45", "83.49", "83.57"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-10",
+      "categorie": "ADM",
+      "intitule_fr": "IVAC — demande de qualification (victimes d'infractions criminelles)",
+      "mots_cles": ["IVAC", "victime d'acte criminel", "P-9.2.1", "aide financière", "crime victims compensation"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "8 s., 25 Loi visant à aider les personnes victimes d'infractions criminelles et à favoriser leur rétablissement (RLRQ, c. P-9.2.1)",
+      "delai_resume_fr": "3 ans (présomption de renonciation réfragable : motif raisonnable); violences sexuelle/enfance/conjugale : en tout temps; infractions antérieures au 13 oct. 2021 : 2 ans",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue", "imprescriptible"],
+      "point_depart_et_pieges_fr": "Connaissance du préjudice ou décès de la victime (art. 25 Loi P-9.2.1). Loi hors corpus MCP-Legislation : vérifier directement sur LégisQuébec.",
+      "ref_delai_fr": "25 Loi P-9.2.1",
+      "regimes_calendrier_suggere": ["qc_li", "qc_prescription"],
+      "pistes_lois": [],
+      "hors_corpus_lois": [
+        "Loi visant à aider les personnes victimes d'infractions criminelles et à favoriser leur rétablissement (RLRQ, c. P-9.2.1), art. 8 s., 25"
+      ],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "ADM-11",
+      "categorie": "ADM",
+      "intitule_fr": "Aide juridique — demandes de révision",
+      "mots_cles": ["aide juridique", "admissibilité financière", "révision aide juridique", "LAJ", "legal aid"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "4.1 s. Loi sur l'aide juridique (LAJ); révisions : 74-75 LAJ",
+      "delai_resume_fr": "Refus, retrait, remboursement : 30 jours; admissibilité financière (comité de révision) : 15 jours",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Décision du directeur général ou avis de décision financière (art. 74-75 LAJ). Loi hors corpus MCP-Legislation.",
+      "ref_delai_fr": "74-75 LAJ",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [],
+      "hors_corpus_lois": [
+        "Loi sur l'aide juridique et sur la prestation de certains autres services juridiques (RLRQ, c. A-14), art. 4.1 s., 74-75"
+      ],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRV-01",
+      "categorie": "TRV",
+      "intitule_fr": "Congédiement sans cause juste et suffisante (LNT)",
+      "mots_cles": ["congédiement", "cause juste et suffisante", "45 jours", "LNT", "TAT", "unjust dismissal", "124 LNT"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "124 Loi sur les normes du travail (LNT); relèvement TAT : 15 LITAT",
+      "delai_resume_fr": "45 jours du congédiement (délai de rigueur; le TAT peut relever en vertu de l'art. 15 LITAT pour motif raisonnable sans préjudice grave)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Exige 2 ans de service continu dans la même entreprise (sauf cadre supérieur); dépôt à la CNESST ou directement au TAT dans les 45 jours (art. 124 LNT). Loi 'n-1.1' et 't-15.1' situées dans le domaine 'travail'.",
+      "ref_delai_fr": "124 LNT; 15 LITAT",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "n-1.1", "domain": "travail", "articles": ["124"], "role": "les_deux" },
+        { "law": "t-15.1", "domain": "travail", "articles": ["15"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRV-02",
+      "categorie": "TRV",
+      "intitule_fr": "Pratiques interdites (LNT)",
+      "mots_cles": ["pratique interdite", "représailles emploi", "congédiement retraite", "LNT", "prohibited practice", "122", "123"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "122, 122.1 LNT (interdictions); recours : 123 LNT",
+      "delai_resume_fr": "45 jours de la pratique reprochée (90 jours si motif de l'art. 122.1 LNT — congédiement/suspension/retraite)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Plainte à la CNESST ou au TAT dans les 45 jours (90 jours sous art. 123.1 LNT); relèvement possible devant le TAT sous l'art. 15 LITAT.",
+      "ref_delai_fr": "123, 123.1 LNT; 15 LITAT",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "n-1.1", "domain": "travail", "articles": ["122", "122.1", "123", "123.1"], "role": "les_deux" },
+        { "law": "t-15.1", "domain": "travail", "articles": ["15"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRV-03",
+      "categorie": "TRV",
+      "intitule_fr": "Harcèlement psychologique au travail (LNT)",
+      "mots_cles": ["harcèlement psychologique", "milieu de travail", "CNESST", "TAT", "psychological harassment", "123.7 LNT"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "81.18-81.20 LNT (droit à un milieu exempt de harcèlement); recours : 123.6 s. LNT",
+      "delai_resume_fr": "2 ans de la dernière manifestation de la conduite; demande de déférer au TAT sur refus de la CNESST : 30 jours (art. 123.9 LNT)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Dernière manifestation de la conduite fautive (art. 123.7 LNT); relèvement possible devant le TAT (art. 15 LITAT).",
+      "ref_delai_fr": "123.7, 123.9 LNT; 15 LITAT",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "n-1.1", "domain": "travail", "articles": ["81.18", "81.19", "123.6", "123.7", "123.9"], "role": "les_deux" },
+        { "law": "t-15.1", "domain": "travail", "articles": ["15"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRV-04",
+      "categorie": "TRV",
+      "intitule_fr": "Réclamation civile pécuniaire sous la LNT",
+      "mots_cles": ["salaire impayé", "vacances", "indemnité de départ", "réclamation LNT", "unpaid wages claim", "115 LNT"],
+      "nature": "personnelle",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "Normes (40 s. LNT); recours civil : 98-99, 113 LNT",
+      "delai_resume_fr": "1 an à compter de chaque échéance (prescription — art. 115 LNT)",
+      "delai_types": ["prescription"],
+      "point_depart_et_pieges_fr": "Attention : l'action civile fondée sur le contrat de travail (C.c.Q.) suit 3 ans (art. 2925 C.c.Q.), mais les droits issus de la LNT se prescrivent par 1 an (art. 115 LNT).",
+      "ref_delai_fr": "115 LNT",
+      "regimes_calendrier_suggere": ["qc_prescription"],
+      "pistes_lois": [
+        { "law": "n-1.1", "domain": "travail", "articles": ["98", "99", "113", "115"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRV-05",
+      "categorie": "TRV",
+      "intitule_fr": "Code du travail — plaintes, juste représentation et griefs",
+      "mots_cles": ["Code du travail", "juste représentation", "grief", "entrave syndicale", "duty of fair representation", "grievance", "16 CT", "47.2 CT", "71 CT"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "12-15 Code du travail (CT — interdictions); 47.2 CT (juste représentation); 100 s. CT (grief)",
+      "delai_resume_fr": "Plaintes (art. 12-15) : 30 jours (art. 14.0.1, 16 CT); juste représentation (art. 47.2) : 6 mois (art. 47.5 CT); droits issus d'une convention collective : 6 mois (art. 71 CT)",
+      "delai_types": ["prescription", "decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Connaissance de la contravention, sanction ou naissance de la cause d'action; vérifier les délais propres de la convention collective et le pouvoir de relèvement du TAT (art. 15 LITAT).",
+      "ref_delai_fr": "14.0.1, 16, 47.5, 71 CT; 15 LITAT",
+      "regimes_calendrier_suggere": ["qc_li", "qc_prescription"],
+      "pistes_lois": [
+        { "law": "c-27", "domain": "travail", "articles": ["12", "14.0.1", "16", "47.2", "47.5", "71", "100"], "role": "les_deux" },
+        { "law": "t-15.1", "domain": "travail", "articles": ["15"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRV-06",
+      "categorie": "TRV",
+      "intitule_fr": "LATMP — volet travailleur (lésions professionnelles et représailles)",
+      "mots_cles": ["LATMP", "lésion professionnelle", "accident du travail", "maladie professionnelle", "CNESST", "TAT", "270 LATMP", "358 LATMP"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "condamnation",
+      "ref_fondement_fr": "32 (représailles); 44 s. (droit à l'indemnité); réclamations : 267 s. LATMP",
+      "delai_resume_fr": "Plainte représailles (art. 32) : 30 jours (art. 253); réclamation : 6 mois (violence sexuelle : 2 ans); révision CNESST : 30 jours (art. 358); contestation TAT : 60 jours (art. 359)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Lésion, décès ou connaissance de la maladie professionnelle (art. 270-272 LATMP). Régime exclusif écartant le recours civil contre l'employeur (art. 438 LATMP); relèvement TAT sous art. 15 LITAT.",
+      "ref_delai_fr": "32, 253, 270-272, 358-359 LATMP",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "a-3.001", "domain": "travail", "articles": ["32", "253", "270", "271", "272", "358", "359", "438"], "role": "les_deux" },
+        { "law": "t-15.1", "domain": "travail", "articles": ["15"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRV-07",
+      "categorie": "TRV",
+      "intitule_fr": "LATMP — volet employeur (imputation et transfert de coûts)",
+      "mots_cles": ["imputation CNESST", "transfert de coûts", "travailleur handicapé", "employeur", "cost transfer", "326 LATMP", "329 LATMP"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "326, 329 LATMP",
+      "delai_resume_fr": "Transfert de coûts : 1 an de l'accident (art. 326); partage travailleur déjà handicapé : avant l'expiration de la 3e année suivant l'année de la lésion (art. 329); contestation TAT financement : 60 jours (art. 359.1)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Demande écrite motivée auprès de la CNESST dans les délais stricts des art. 326 et 329 LATMP.",
+      "ref_delai_fr": "326, 329, 359.1 LATMP",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "a-3.001", "domain": "travail", "articles": ["326", "329", "359.1"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "TRV-08",
+      "categorie": "TRV",
+      "intitule_fr": "Code canadien du travail (entreprises fédérales)",
+      "mots_cles": ["Code canadien du travail", "CCRI", "entreprise fédérale", "congédiement injuste fédéral", "Canada Labour Code", "CIRB", "240 CCT"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "97 (pratiques déloyales), 133 et 147 (représailles), 240 (congédiement injuste) Code canadien du travail (CCT)",
+      "delai_resume_fr": "Plaintes au CCRI et congédiement injuste : 90 jours",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Connaissance des circonstances ou date du congédiement (art. 97(2), 133(2), 240(2)-(3) CCT); vérifier le seuil de 12 mois de service continu sous l'art. 240(1). Loi 'ca-l-2' dans domaine 'travail'.",
+      "ref_delai_fr": "97, 133, 240 CCT",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-l-2", "domain": "travail", "articles": ["97", "133", "147", "240"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "APP-01",
+      "categorie": "APP",
+      "intitule_fr": "Appel civil — Cour d'appel du Québec",
+      "mots_cles": ["appel civil", "Cour d'appel", "déclaration d'appel", "permission d'appeler", "appel incident", "déchéance", "360", "361", "363"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "30-31 C.p.c. (droit d'appel — plein droit ou sur permission)",
+      "delai_resume_fr": "30 jours (plein droit ou permission); appel incident : 10 jours; jugements art. 361 : 10 jours (fin d'injonction interlocutoire, libération refusée, saisie avant jugement) ou 5 jours (intégrité de la personne, garde/évaluation psychiatrique)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Avis du jugement ou prononcé à l'audience (art. 360 C.p.c.). Rigueur et déchéance expresse (art. 363 C.p.c.) : la Cour d'appel peut relever de la déchéance seulement dans les 6 mois du jugement (chances raisonnables de succès + impossibilité en fait d'agir plus tôt).",
+      "ref_delai_fr": "360-363 C.p.c.",
+      "regimes_calendrier_suggere": ["qc_cpc"],
+      "pistes_lois": [
+        { "law": "cpc", "domain": "core", "articles": ["30", "31", "352", "360", "361", "362", "363"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "APP-02",
+      "categorie": "APP",
+      "intitule_fr": "Cour suprême du Canada (autorisation d'appel et appel)",
+      "mots_cles": ["Cour suprême du Canada", "autorisation d'appel", "avis d'appel", "mois de juillet exclu", "Supreme Court of Canada", "leave to appeal", "58"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "40 Loi sur la Cour suprême (L.R.C. 1985, ch. S-26)",
+      "delai_resume_fr": "Autorisation d'appel : 60 jours; avis d'appel : 30 jours (le mois de juillet est exclu du calcul — art. 58(2))",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Jugement porté en appel ou jugement accordant l'autorisation (art. 58(1) Loi sur la Cour suprême); le mois de juillet ne compte pas dans la computation (art. 58(2)).",
+      "ref_delai_fr": "58 Loi sur la Cour suprême",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-s-26", "domain": "core", "articles": ["40", "58"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "APP-03",
+      "categorie": "APP",
+      "intitule_fr": "Cours fédérales (contrôle judiciaire et appel)",
+      "mots_cles": ["Cour fédérale", "Cour d'appel fédérale", "contrôle judiciaire fédéral", "juillet août exclus", "Federal Court", "Federal Court of Appeal", "18.1 LCF", "27 LCF"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "18.1 (contrôle judiciaire), 27 (appel), 28 (contrôle en C.A.F.) Loi sur les Cours fédérales (LCF)",
+      "delai_resume_fr": "Contrôle judiciaire (C.F. / C.A.F.) : 30 jours (prorogeable); appel à la C.A.F. : 10 jours (interlocutoire) ou 30 jours (final — juillet et août exclus du calcul)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Première communication de la décision (18.1(2)) ou prononcé du jugement (27(2) LCF : juillet et août exclus des 30 jours pour jugement final). Loi 'ca-f-7' dans le domaine 'cours-federales'.",
+      "ref_delai_fr": "18.1(2), 27(2) LCF",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-f-7", "domain": "cours-federales", "articles": ["18.1", "27", "28"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "APP-04",
+      "categorie": "APP",
+      "intitule_fr": "Appels statutaires à la Cour du Québec (TAL, CAI, TAQ)",
+      "mots_cles": ["appel Cour du Québec", "appel TAL", "appel CAI", "appel TAQ", "92 LTAL", "149 LAI", "63 LPRP", "160 LJA"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "91 LTAL; 147 LAI; 61 LPRP; 159 LJA (droits d'appel)",
+      "delai_resume_fr": "TAL : 30 jours (permission, de la connaissance); CAI : interlocutoire 10 jours, final 30 jours (+ signification 10 jours du dépôt); TAQ (immobilier/agricole) : 30 jours (permission)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Vérifier l'ancrage propre à chaque régime (connaissance sous 92 LTAL; notification sous 149 LAI / 63 LPRP avec signification dans les 10 jours du dépôt sous 151 LAI / 65 LPRP).",
+      "ref_delai_fr": "92 LTAL; 147.1, 149, 151 LAI; 61.1, 63, 65 LPRP; 160 LJA",
+      "regimes_calendrier_suggere": ["qc_cpc", "qc_li"],
+      "pistes_lois": [
+        { "law": "t-15.01", "domain": "core", "articles": ["91", "92"], "role": "les_deux" },
+        { "law": "a-2.1", "domain": "core", "articles": ["147", "147.1", "149", "151"], "role": "les_deux" },
+        { "law": "p-39.1", "domain": "core", "articles": ["61", "61.1", "63", "65"], "role": "les_deux" },
+        { "law": "j-3", "domain": "core", "articles": ["159", "160"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "APP-05",
+      "categorie": "APP",
+      "intitule_fr": "Faillite — appels (registraire ou tribunal)",
+      "mots_cles": ["appel faillite", "registraire de faillite", "10 jours LFI", "bankruptcy appeal", "193 LFI"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "193 LFI (droit d'appel)",
+      "delai_resume_fr": "10 jours (décision du registraire ou jugement du tribunal -> Cour d'appel), ou autre délai fixé par le juge",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Délai très court de 10 jours suivant la date de l'ordonnance ou de la décision (art. 30(2) et 31(1) Règles générales sur la faillite et l'insolvabilité, C.R.C., ch. 368).",
+      "ref_delai_fr": "30(2), 31(1) Règles générales sur la faillite et l'insolvabilité",
+      "regimes_calendrier_suggere": ["ca_li"],
+      "pistes_lois": [
+        { "law": "ca-b-3", "domain": "core", "articles": ["193"], "role": "fondement" },
+        { "law": "ca-crc-368", "domain": "core", "articles": ["30", "31"], "role": "delai" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": false,
+      "arrets_cles": []
+    },
+    {
+      "code": "APP-06",
+      "categorie": "APP",
+      "intitule_fr": "Divorce et ordonnances accessoires — appel",
+      "mots_cles": ["appel divorce", "ordonnance accessoire", "divorce appeal", "21 Loi sur le divorce"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "21 Loi sur le divorce (L.R.C. 1985, ch. 3 (2e suppl.))",
+      "delai_resume_fr": "30 jours du prononcé (prorogeable pour motifs particuliers, même après expiration; attention au 31e jour pour prise d'effet du divorce)",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Hors périmètre rédactionnel du greffon civil/commercial; le jugement de divorce prend effet le 31e jour suivant son prononcé (art. 12(1) Loi sur le divorce) et aucun appel n'est possible du divorce une fois entré en vigueur (art. 21(2)).",
+      "ref_delai_fr": "12(1), 21 Loi sur le divorce",
+      "regimes_calendrier_suggere": ["ca_li", "qc_cpc"],
+      "pistes_lois": [
+        { "law": "ca-d-3.4", "domain": "core", "articles": ["12", "21"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": true,
+      "arrets_cles": []
+    },
+    {
+      "code": "APP-07",
+      "categorie": "APP",
+      "intitule_fr": "Pénal / réglementaire — appel et rétractation (C.p.p.)",
+      "mots_cles": ["appel pénal", "rétractation pénale", "Code de procédure pénale", "C.p.p.", "252", "271", "296"],
+      "nature": "etat_ou_statutaire",
+      "fondement_regime": "legal_statutaire",
+      "resultat": "constitutif_extinctif",
+      "ref_fondement_fr": "252 C.p.p. (rétractation); 266-271 C.p.p. (appel à la C.S.); 291-296 C.p.p. (permission d'appeler à la C.A.)",
+      "delai_resume_fr": "Appel à la Cour supérieure : 30 jours du jugement; permission d'appeler à la C.A. : 30 jours du jugement; rétractation (jugement par défaut) : 15 jours de la connaissance",
+      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "point_depart_et_pieges_fr": "Hors périmètre rédactionnel du greffon civil/commercial; prorogation possible sur demande écrite même après expiration (art. 271, 296 C.p.p.) ou impossibilité en rétractation (art. 252 C.p.p.). Loi 'c-25.1' dans domaine 'penal'.",
+      "ref_delai_fr": "252, 271, 296 C.p.p.",
+      "regimes_calendrier_suggere": ["qc_li"],
+      "pistes_lois": [
+        { "law": "c-25.1", "domain": "penal", "articles": ["252", "266", "267", "271", "291", "292", "296"], "role": "les_deux" }
+      ],
+      "hors_corpus_lois": [],
+      "hors_perimetre_litige_civil": true,
+      "arrets_cles": []
+    }
+  ]
+}

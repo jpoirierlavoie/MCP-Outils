@@ -1,10 +1,12 @@
 MCP-Outils (outils.poirierlavoie.ca)
 Copyright 2026 Jason Poirier Lavoie (avocat / lawyer, Québec)
 
-Ce logiciel, son glossaire curé et sa documentation originale sont publiés sous
-la licence Apache, version 2.0 (identifiant SPDX : Apache-2.0 ; voir LICENSE).
-This software, its curated glossary, and its original documentation are licensed
-under the Apache License, Version 2.0 (SPDX Identifier: Apache-2.0; see LICENSE).
+Ce logiciel, son glossaire curé, sa taxonomie curée des recours et sa documentation
+originale sont publiés sous la licence Apache, version 2.0 (identifiant SPDX :
+Apache-2.0 ; voir LICENSE).
+This software, its curated glossary, its curated action taxonomy, and its
+original documentation are licensed under the Apache License, Version 2.0
+(SPDX Identifier: Apache-2.0; see LICENSE).
 
 ================================================================================
 1. CRÉATION ASSISTÉE PAR IA ET VOCATION D'INTÉRÊT PUBLIC /
@@ -12,15 +14,17 @@ under the Apache License, Version 2.0 (SPDX Identifier: Apache-2.0; see LICENSE)
 ================================================================================
 
 FRANÇAIS — Ce serveur MCP public (calculateur de délais C.p.c., intérêts
-art. 1619 C.c.Q., greffes, registres, adresses, terminologie, taux Banque du
-Canada, IPC Statistique Canada et fixation de loyer TAL / loyers SCHL), ses
-schémas, ses tests et son glossaire curé de rang 1 ont été élaborés en grande
-partie avec l'assistance de systèmes d'intelligence artificielle et sont mis
+art. 1619 C.c.Q., taxonomie des recours et délais de prescription, greffes,
+registres, adresses, terminologie, taux Banque du Canada, IPC Statistique Canada
+et fixation de loyer TAL / loyers SCHL), ses schémas, ses tests, sa taxonomie
+des recours et son glossaire curé de rang 1 ont été élaborés en grande partie
+avec l'assistance de systèmes d'intelligence artificielle et sont mis
 gratuitement à la disposition du public pour l'intérêt général.
 
 ENGLISH — This public MCP server (C.C.P. deadlines, art. 1619 C.C.Q. interest,
-court registries, business registries, addresses, terminology, Bank of Canada
-rates, StatCan CPI, and TAL/CMHC rent), its schemas, tests, and Rank-1
+taxonomy of legal actions & prescription deadlines, court registries, business
+registries, addresses, terminology, Bank of Canada rates, StatCan CPI, and
+TAL/CMHC rent), its schemas, tests, curated action taxonomy, and Rank-1
 curated glossary were built with substantial assistance from artificial
 intelligence systems and are released free of charge for the public benefit.
 
@@ -30,10 +34,11 @@ intelligence systems and are released free of charge for the public benefit.
 ================================================================================
 
 FRANÇAIS — La licence Apache-2.0 s'applique exclusivement au code source, aux
-schémas, aux tests, à la documentation originale et au glossaire curé dont
-Jason Poirier Lavoie est titulaire. Aucun droit d'auteur ni statut officiel
-n'est revendiqué sur les jeux de données publics tiers intégrés ou desservis,
-lesquels demeurent régis par leurs licences respectives :
+schémas, aux tests, à la documentation originale, à la taxonomie des recours
+(taxonomie_recours_qc.json) et au glossaire curé dont Jason Poirier Lavoie est
+titulaire. Aucun droit d'auteur ni statut officiel n'est revendiqué sur les
+textes législatifs cités ni sur les jeux de données publics tiers intégrés ou
+desservis, lesquels demeurent régis par leurs licences respectives :
 
 - Registraire des entreprises du Québec (REQ) — fichier ouvert :
   CC BY-NC-SA 4.0 (Attribution - Pas d'Utilisation Commerciale - Partage dans
@@ -65,8 +70,9 @@ lesquels demeurent régis par leurs licences respectives :
   d'utilisation : https://www.gleif.org/en/meta/lei-data-terms-of-use).
 
 ENGLISH — Apache-2.0 applies solely to the source code, schemas, tests,
-original documentation, and curated Rank-1 glossary. No copyright or official
-status is claimed over third-party public datasets integrated or served, which
+original documentation, curated taxonomy of actions (taxonomie_recours_qc.json),
+and curated Rank-1 glossary. No copyright or official status is claimed over
+cited statutes or third-party public datasets integrated or served, which
 remain governed by their respective upstream licenses:
 
 - Registraire des entreprises du Québec (REQ) & Office québécois de la langue
@@ -106,3 +112,14 @@ right to use the author's name for endorsement (Apache-2.0 § 6). Users remain
 solely responsible for verifying official sources and complying with upstream
 open-data licenses (including CC BY-NC-SA 4.0 non-commercial terms on REQ and
 OQLF datasets).
+
+Note sur la taxonomie des recours / Note on the curated action taxonomy :
+FRANÇAIS — La taxonomie des actions en justice (taxonomie_recours_qc.json) est
+une classification doctrinale et un aide-mémoire indicatif. Les fondements,
+délais et qualifications retournés doivent toujours être vérifiés à la source
+dans les textes législatifs consolidés (via MCP-Legislation / LégisQuébec /
+Justice Canada) et confirmés par l'avocat responsable avant toute procédure.
+ENGLISH — The taxonomy of actions (taxonomie_recours_qc.json) is an indicative
+classification and memory aid only. Returned statutory bases, deadlines, and
+qualifications must always be verified against consolidated primary legislation
+and confirmed by responsible counsel before any filing.

@@ -30,6 +30,7 @@ import {
   palaisList,
   parseCourtFile,
 } from "../core/qcTools.js";
+import { PrescriptionRecoursInputSchema, prescriptionRecours } from "../core/recours.js";
 import {
   RegistreGetEntityInputSchema,
   RegistreSearchEntitiesInputSchema,
@@ -48,9 +49,9 @@ import {
 
 export const SERVER_NAME = "mcp-outils";
 export const SERVER_TITLE = "MCP Outils";
-export const SERVER_VERSION = "3.0.1";
+export const SERVER_VERSION = "3.1.0";
 export const SERVER_DESCRIPTION =
-  "Serveur MCP sans journalisation et déterministe pour le litige civil québécois : jours fériés et délais (C.p.c. / L.I.), intérêts légaux et indemnité additionnelle (art. 1619 C.c.Q., art. 28 L.A.F., taux préférentiel BDC), greffes et palais de justice (relevé MJQ), registres d'entreprises (REQ, RBQ, OPC, RENA, Corporations Canada, GLEIF), adresses civiques et lots RQA, terminologie bijuridique, taux Banque du Canada, IPC StatCan et calculateur TAL (RLRQ, c. T-15.01, r. 2).";
+  "Serveur MCP sans journalisation et déterministe pour le litige civil québécois : jours fériés et délais (C.p.c. / L.I.), intérêts légaux et indemnité additionnelle (art. 1619 C.c.Q., art. 28 L.A.F., taux préférentiel BDC), qualification et prescription des recours, greffes et palais de justice (relevé MJQ), registres d'entreprises (REQ, RBQ, OPC, RENA, Corporations Canada, GLEIF), adresses civiques et lots RQA, terminologie bijuridique, taux Banque du Canada, IPC StatCan et calculateur TAL (RLRQ, c. T-15.01, r. 2).";
 
 export const INSTRUCTIONS =
   "Serveur MCP sans état applicatif ni journalisation des charges utiles, s'exécutant exclusivement à partir de règles arithmétiques, de tables statiques et de quatre bases D1 en lecture seule à la requête (aucun appel HTTP sortant, openWorldHint: false, readOnlyHint: true) : " +
@@ -59,7 +60,8 @@ export const INSTRUCTIONS =
   "3) Registres d'entreprises — registre_search et registre_get_entity interrogent des instantanés locaux de données ouvertes (REQ, RBQ, OPC, RENA, Corporations Canada et GLEIF Golden Copy CC0 1.0 pour les LEI et hiérarchies corporatives Level 2). Les dirigeants, administrateurs et actionnaires personnes physiques sont exclus des jeux ouverts (Loi sur la publicité légale des entreprises, RLRQ, c. P-44.1 ; L.C.S.A.) : consulter les portails officiels (REQ, Corporations Canada, PCI/ISC et GLEIF) retournés dans portails_officiels avant toute signification ou désignation finale d'une partie. " +
   "4) Adresses civiques — adresse_verify vérifie et normalise une adresse québécoise selon le Référentiel québécois des adresses (RQA, MRNF). La présence au RQA atteste l'existence municipale d'une adresse civique, jamais le domicile ou l'établissement d'une partie ; les lots cadastraux et matricules n'ont qu'une valeur indicative (seul le Registre foncier du Québec fait foi). " +
   "5) Terminologie juridique bilingue et bijuridique — terminologie_lookup, termino_attestations et terminologie_scan assistent le choix terminologique FR/EN et détectent les calques et faux amis de common law ou de droit français sans jamais réécrire le texte ni remplacer l'interprétation des textes officiels (pour le texte intégral des lois et règlements, employer « lois » ; pour la jurisprudence, employer « juris »). " +
-  "6) Économie, IPC et logement — taux_boc_rates consulte hors ligne les taux de change BdC/StatCan (midi HE avant le 2017-05-01, moyenne 16 h 30 HE depuis 2017-05-01) et les taux V39079/V122530/V80691311 avec conversion BigInt (art. 12 Loi sur la monnaie) ; indice_ipc fournit les indices IPC StatCan (18-10-0004-01 / 18-10-0005-01) et l'indexation contractuelle en BigInt avec contrôle strict d'année de base (2002=100 vs 1992=100) ; loyer_tal expose les barèmes TAL (2015–2027), le calculateur post-1er janvier 2026 (RLRQ, c. T-15.01, r. 2 ; Décret 1455-2025) avec gardes transitoires et art. 1955 C.c.Q., ainsi que les loyers moyens SCHL (34-10-0133-01).";
+  "6) Économie, IPC et logement — taux_boc_rates consulte hors ligne les taux de change BdC/StatCan (midi HE avant le 2017-05-01, moyenne 16 h 30 HE depuis 2017-05-01) et les taux V39079/V122530/V80691311 avec conversion BigInt (art. 12 Loi sur la monnaie) ; indice_ipc fournit les indices IPC StatCan (18-10-0004-01 / 18-10-0005-01) et l'indexation contractuelle en BigInt avec contrôle strict d'année de base (2002=100 vs 1992=100) ; loyer_tal expose les barèmes TAL (2015–2027), le calculateur post-1er janvier 2026 (RLRQ, c. T-15.01, r. 2 ; Décret 1455-2025) avec gardes transitoires et art. 1955 C.c.Q., ainsi que les loyers moyens SCHL (34-10-0133-01). " +
+  "7) Qualification et prescription des recours — prescription_recours interroge hors ligne la taxonomie québécoise des actions en justice (20 catégories, 142 recours nommés, fondements substantiels, délais indicatifs, déchéances, avis préalables, règles transversales et pistes exactes vers MCP-Legislation 'lois') : vérifier toujours les textes consolidés via « lois » et faire confirmer l'échéance finale par l'avocat responsable.";
 
 const READ_ONLY_LOCAL_ANNOTATIONS = {
   readOnlyHint: true,
@@ -68,7 +70,14 @@ const READ_ONLY_LOCAL_ANNOTATIONS = {
   openWorldHint: false,
 } as const;
 
-type ToolFamily = "calcul" | "greffe" | "registre" | "adresse" | "terminologie" | "economie";
+type ToolFamily =
+  | "calcul"
+  | "recours"
+  | "greffe"
+  | "registre"
+  | "adresse"
+  | "terminologie"
+  | "economie";
 
 export interface OutilsBindings {
   DB_TERMINOLOGIE?: D1Database;
@@ -116,6 +125,14 @@ const TOOL_SPECS: ReadonlyArray<{
       "Calcule en arithmétique exacte (intérêt simple art. 1620 C.c.Q., convention Exact/Exact 365/366, date de départ exclue / date de fin incluse, accumulation rationnelle BigInt arrondie une fois par tranche) les intérêts légaux (5 %) et l'indemnité additionnelle de l'art. 1619 C.c.Q. selon la table embarquée de l'art. 28 L.A.F. (Revenu Québec), un taux contractuel fixe ou le taux préférentiel BDC V80691311 + marge (spread_bps). Supporte 1 à 50 tranches datées et 4 modes ('legal_plus_1619', 'legal_only', 'contractual', 'prime_plus_margin'). Ne fait jamais d'extrapolation au-delà de la dernière période vérifiée.",
     family: "calcul",
     inputSchema: ComputeInterest1619InputSchema,
+  },
+  {
+    name: "prescription_recours",
+    title: "Taxonomie des recours et délais de prescription (QC)",
+    description:
+      "Consulte hors ligne la taxonomie québécoise des actions en justice (20 catégories et 142 recours nommés : REC, CON, RCV, RES, GAG, IMM, CST, COR, HYP, FAI, FAM, SUC, DEC, CJP, INJ, EXE, TRN, ADM, TRV, APP). Retourne la qualification doctrinale (nature personnelle/réelle/mixte, régime contractuel/extracontractuel/légal, résultat), le siège central du droit d'action, le délai indicatif (prescription, déchéance, avis préalable, imprescriptibilité), le point de départ et les pièges fréquents, les régimes suggérés pour calendrier_deadlines ainsi que les pistes exactes vers MCP-Legislation (lois, y compris le domaine sectoriel et les lois hors corpus) et les règles procédurales transversales (art. 2892 C.c.Q., art. 107 al. 3 et 173 C.p.c.). Appeler avec {} pour l'aperçu des 20 catégories, ou filtrer par code, query, category ou delai_type.",
+    family: "recours",
+    inputSchema: PrescriptionRecoursInputSchema,
   },
   {
     name: "greffe_parse_number",
@@ -421,6 +438,21 @@ export async function callOutilsTool(
       } catch (e) {
         const msg = e instanceof Error ? e.message : String(e);
         return err(`Erreur de validation ou de calcul : ${msg}`);
+      }
+    }
+
+    case "prescription_recours": {
+      try {
+        const result = prescriptionRecours(
+          parsed.data as z.infer<typeof PrescriptionRecoursInputSchema>,
+        );
+        if (!result.ok) {
+          return err(result.text);
+        }
+        return ok(result.text, result.structured as unknown as Record<string, unknown>);
+      } catch (e) {
+        const msg = e instanceof Error ? e.message : String(e);
+        return err(`Erreur de consultation de la taxonomie des recours : ${msg}`);
       }
     }
 

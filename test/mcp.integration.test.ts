@@ -17,6 +17,7 @@ import {
   PalaisListOutputSchema,
   ParseCourtFileOutputSchema,
 } from "../src/core/qcTools.js";
+import { PrescriptionRecoursOutputSchema } from "../src/core/recours.js";
 import {
   RegistreGetEntityOutputSchema,
   RegistreSearchEntitiesOutputSchema,
@@ -102,7 +103,7 @@ describe("Worker HTTP & intégration MCP", () => {
     const healthJson = (await health.json()) as Record<string, unknown>;
     expect(healthJson.status).toBe("ok");
     expect(healthJson.service).toBe("mcp-outils");
-    expect(healthJson.version).toBe("3.0.1");
+    expect(healthJson.version).toBe("3.1.0");
     expect(healthJson.commit).toBe("inconnu");
     expect(healthJson.request_payload_logging).toBe(false);
 
@@ -114,7 +115,7 @@ describe("Worker HTTP & intégration MCP", () => {
     expect(healthAlias.status).toBe(200);
     const healthAliasJson = (await healthAlias.json()) as Record<string, unknown>;
     expect(healthAliasJson.status).toBe("ok");
-    expect(healthAliasJson.version).toBe("3.0.1");
+    expect(healthAliasJson.version).toBe("3.1.0");
 
     const healthWithCommit = await worker.fetch(
       new Request("https://outils.poirierlavoie.ca/health"),
@@ -137,6 +138,7 @@ describe("Worker HTTP & intégration MCP", () => {
       "calendrier_holidays",
       "calendrier_deadlines",
       "interets_1619",
+      "prescription_recours",
       "greffe_parse_number",
       "palais_list",
       "palais_get",
@@ -221,7 +223,7 @@ describe("Worker HTTP & intégration MCP", () => {
     );
     expect(cardBody.name).toBe("ca.poirierlavoie.outils/mcp-outils");
     expect(cardBody.title).toBe("MCP Outils");
-    expect(cardBody.version).toBe("3.0.1");
+    expect(cardBody.version).toBe("3.1.0");
     expect(cardBody.websiteUrl).toBe("https://outils.poirierlavoie.ca/");
     expect(cardBody.repository).toEqual({
       url: "https://github.com/jpoirierlavoie/MCP-Outils",
@@ -565,7 +567,7 @@ describe("Worker HTTP & intégration MCP", () => {
     expect(resStealth.status).toBe(404);
   });
 
-  it("expose les 15 outils via tools/list et retourne des résultats conformes aux outputSchema", async () => {
+  it("expose les 16 outils via tools/list et retourne des résultats conformes aux outputSchema", async () => {
     const listRes = await mcpPost("tools/list", {});
     expect(listRes.status).toBe(200);
     const tools =
@@ -583,6 +585,7 @@ describe("Worker HTTP & intégration MCP", () => {
       "loyer_tal",
       "palais_get",
       "palais_list",
+      "prescription_recours",
       "registre_get_entity",
       "registre_search",
       "taux_boc_rates",
@@ -724,6 +727,46 @@ describe("Worker HTTP & intégration MCP", () => {
     expect(palaisGetXor.status).toBe(200);
     expect(palaisGetXor.body.result?.isError).toBe(true);
     expect(palaisGetXor.body.result?.structuredContent).toBeUndefined();
+
+    const recoursOverviewCall = await mcpPost("tools/call", {
+      name: "prescription_recours",
+      arguments: {},
+    });
+    expect(recoursOverviewCall.status).toBe(200);
+    expect(recoursOverviewCall.body.result?.isError).not.toBe(true);
+    const recoursOverviewParsed = PrescriptionRecoursOutputSchema.parse(
+      recoursOverviewCall.body.result?.structuredContent,
+    );
+    expect(recoursOverviewParsed.mode).toBe("apercu");
+    expect(recoursOverviewParsed.total_matching).toBe(142);
+
+    const recoursFicheCall = await mcpPost("tools/call", {
+      name: "prescription_recours",
+      arguments: { code: "CON-07" },
+    });
+    expect(recoursFicheCall.status).toBe(200);
+    expect(recoursFicheCall.body.result?.isError).not.toBe(true);
+    const recoursFicheParsed = PrescriptionRecoursOutputSchema.parse(
+      recoursFicheCall.body.result?.structuredContent,
+    );
+    expect(recoursFicheParsed.mode).toBe("fiche");
+    expect(recoursFicheParsed.results[0]?.code).toBe("CON-07");
+
+    const recoursUnknownCall = await mcpPost("tools/call", {
+      name: "prescription_recours",
+      arguments: { code: "CON-99" },
+    });
+    expect(recoursUnknownCall.status).toBe(200);
+    expect(recoursUnknownCall.body.error).toBeUndefined();
+    expect(recoursUnknownCall.body.result?.isError).toBe(true);
+
+    const recoursExtraKeyCall = await mcpPost("tools/call", {
+      name: "prescription_recours",
+      arguments: { code: "CON-07", cle_inconnue_interdite: true },
+    });
+    expect(recoursExtraKeyCall.status).toBe(200);
+    expect(recoursExtraKeyCall.body.error).toBeUndefined();
+    expect(recoursExtraKeyCall.body.result?.isError).toBe(true);
   });
 
   it("renvoie isError: true (jamais HTTP 500 ni -32602 fatal) si un binding D1 est absent ou si une clé inconnue est fournie", async () => {

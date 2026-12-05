@@ -57,18 +57,18 @@ describe("Parité README, manifestes Antigravity / Gemini et fiche SEP-2127", ()
   const wranglerCfg = JSON.parse(wranglerRaw) as { name: string };
   const card = carteServeur();
 
-  it("le registre des 15 outils concorde 1:1 avec le tableau du README", () => {
+  it("le registre des 16 outils concorde 1:1 avec le tableau du README", () => {
     const nomsRegistre = listToolDescriptors()
       .map((d) => d.name)
       .sort();
-    expect(nomsRegistre).toHaveLength(15);
+    expect(nomsRegistre).toHaveLength(16);
 
     const cites = [
       ...readme.matchAll(
-        /^\| `(?:calcul|greffe|registre|adresse|terminologie|economie)` \| `([a-z0-9_]+)` \|/gm,
+        /^\| `(?:calcul|recours|greffe|registre|adresse|terminologie|economie)` \| `([a-z0-9_]+)` \|/gm,
       ),
     ].map((m) => m[1]!);
-    expect(cites).toHaveLength(15);
+    expect(cites).toHaveLength(16);
     expect([...new Set(cites)].sort()).toEqual(nomsRegistre);
   });
 
