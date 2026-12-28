@@ -531,6 +531,25 @@ export function prescriptionRecours(
           text: `Le recours « ${entryByCode.code} » ne correspond pas au filtre delai_type='${delaiFilter}'.`,
         };
       }
+      if (rawQuery !== null) {
+        const foldedQuery = foldAsciiAlnum(rawQuery);
+        const queryTokens = foldedQuery.split(" ").filter(Boolean);
+        if (queryTokens.length === 0) {
+          return {
+            ok: false,
+            text: "Le paramètre « query » doit contenir au moins un mot-clé alphanumérique.",
+          };
+        }
+        const indexedEntry = getIndexedEntries().find(
+          (item) => item.entry.code === entryByCode.code,
+        );
+        if (!indexedEntry || scoreEntry(indexedEntry, foldedQuery, queryTokens) === 0) {
+          return {
+            ok: false,
+            text: `Le recours « ${entryByCode.code} » ne correspond pas au filtre query='${rawQuery}'.`,
+          };
+        }
+      }
       exactCode = entryByCode.code;
       const showTransversales = includeTransversales;
       const structured: PrescriptionRecoursOutput = {

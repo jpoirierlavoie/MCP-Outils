@@ -261,4 +261,46 @@ describe("Taxonomie des recours et délais de prescription (prescription_recours
     const rendered = formatRecoursText(validated);
     expect(rendered).toContain("Arrêts clés : ABB Inc. c. Domtar Inc., 2010 CSC 12");
   });
+
+  it("valide les corrections de taxonomie et le filtrage query combiné au code exact", () => {
+    const dataset = getTaxonomieDatasetForTests();
+
+    const punitifs = dataset.etiquettes_transversales.find(
+      (t) => t.code === "TAG_DOMMAGES_PUNITIFS",
+    );
+    expect(punitifs?.note_fr).not.toContain("976");
+
+    const suc07 = prescriptionRecours({ code: "SUC-07" });
+    expect(suc07.ok).toBe(true);
+    if (suc07.ok) {
+      const entry = suc07.structured.results[0]!;
+      expect(entry.delai_resume_fr).toContain("décès du débiteur");
+      expect(entry.delai_resume_fr).toContain("684 C.c.Q.");
+      expect(entry.point_depart_et_pieges_fr).toContain("débiteur alimentaire");
+      expect(entry.point_depart_et_pieges_fr).not.toContain("décès du créancier");
+    }
+
+    const cjp06 = prescriptionRecours({ code: "CJP-06" });
+    expect(cjp06.ok).toBe(true);
+    if (cjp06.ok) {
+      expect(cjp06.structured.results[0]?.delai_resume_fr).toContain("au moins 30 jours avant");
+      expect(cjp06.structured.results[0]?.delai_resume_fr).not.toContain("<= 30");
+    }
+
+    const trnAvis = prescriptionRecours({ category: "TRN", delai_type: "avis_prealable" });
+    expect(trnAvis.ok).toBe(true);
+    if (trnAvis.ok) {
+      expect(trnAvis.structured.results.map((r) => r.code)).toContain("TRN-05");
+    }
+    expect(prescriptionRecours({ code: "TRN-05", delai_type: "avis_prealable" }).ok).toBe(true);
+
+    expect(prescriptionRecours({ code: "CON-07", query: "congédiement" }).ok).toBe(false);
+    expect(prescriptionRecours({ code: "CON-07", query: "!!!" }).ok).toBe(false);
+    const con07Match = prescriptionRecours({ code: "CON-07", query: "vice caché" });
+    expect(con07Match.ok).toBe(true);
+    if (con07Match.ok) {
+      expect(con07Match.structured.mode).toBe("fiche");
+      expect(con07Match.structured.results[0]?.code).toBe("CON-07");
+    }
+  });
 });

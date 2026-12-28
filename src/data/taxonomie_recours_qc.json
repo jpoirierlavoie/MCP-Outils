@@ -98,7 +98,7 @@
     {
       "code": "TAG_DOMMAGES_PUNITIFS",
       "titre_fr": "Dommages-intérêts punitifs réclamés",
-      "note_fr": "Ne peuvent être accordés que si une disposition législative expresse l'autorise (art. 1621 C.c.Q.; art. 49 al. 2 Charte québécoise; art. 272 L.p.c., art. 976/1899/1968 C.c.Q., etc.).",
+      "note_fr": "Ne peuvent être accordés que si une disposition législative expresse l'autorise (art. 1621 C.c.Q.; art. 49 al. 2 Charte québécoise; art. 272 L.p.c., art. 1899/1968 C.c.Q., etc.).",
       "pistes_lois": [
         { "law": "ccq", "domain": "core", "articles": ["1621"], "role": "fondement" },
         { "law": "c-12", "domain": "core", "articles": ["49"], "role": "fondement" },
@@ -2156,9 +2156,9 @@
       "fondement_regime": "legal_statutaire",
       "resultat": "condamnation",
       "ref_fondement_fr": "684-695 C.c.Q.",
-      "delai_resume_fr": "6 mois du décès (déchéance — art. 685 C.c.Q.)",
+      "delai_resume_fr": "6 mois du décès du débiteur (déchéance — art. 684 C.c.Q.)",
       "delai_types": ["decheance"],
-      "point_depart_et_pieges_fr": "Délai strict de 6 mois suivant le décès du créancier alimentaire ou du débiteur (art. 685 C.c.Q.).",
+      "point_depart_et_pieges_fr": "Délai strict de 6 mois suivant le décès du débiteur alimentaire (art. 684 C.c.Q.).",
       "ref_delai_fr": "684, 685 C.c.Q.",
       "regimes_calendrier_suggere": ["qc_prescription", "qc_li"],
       "pistes_lois": [
@@ -2418,7 +2418,7 @@
       "fondement_regime": "legal_statutaire",
       "resultat": "declaratoire",
       "ref_fondement_fr": "529 al. 1 (1°), 76-78 C.p.c.; 52 Loi constitutionnelle de 1982; 52 Charte québécoise",
-      "delai_resume_fr": "Imprescriptible sur la validité constitutionnelle (sous réserve d'avis au procureur général <= 30 jours avant mise en état/instruction, art. 76-78 C.p.c.; les dommages associés suivent la prescription)",
+      "delai_resume_fr": "Imprescriptible sur la validité constitutionnelle (sous réserve d'avis au procureur général au moins 30 jours avant mise en état/instruction, art. 76-78 C.p.c.; les dommages associés suivent la prescription)",
       "delai_types": ["imprescriptible", "avis_prealable"],
       "point_depart_et_pieges_fr": "Signifier l'avis prévu aux art. 76-78 C.p.c. au procureur général du Québec (et du Canada le cas échéant) au moins 30 jours avant la mise en état ou l'instruction.",
       "ref_delai_fr": "76-78 C.p.c.",
@@ -2741,7 +2741,7 @@
       "resultat": "condamnation",
       "ref_fondement_fr": "Loi sur le transport aérien (LTA), ann. I, art. 17-19 (Varsovie) / ann. VI (Montréal), selon le trajet",
       "delai_resume_fr": "2 ans (généralement traité comme délai de déchéance)",
-      "delai_types": ["decheance_relevable_ou_qualif_debattue"],
+      "delai_types": ["decheance_relevable_ou_qualif_debattue", "avis_prealable"],
       "point_depart_et_pieges_fr": "Arrivée à destination, date prévue d'arrivée ou arrêt du transport (art. 29 LTA, ann. I / art. 35 ann. VI); avis écrits très courts pour avarie ou retard des bagages/marchandises (7 / 14 / 21 jours selon ann. VI). Loi hors corpus MCP-Legislation.",
       "ref_delai_fr": "29 LTA, ann. I; 35 LTA, ann. VI",
       "regimes_calendrier_suggere": ["ca_li"],
