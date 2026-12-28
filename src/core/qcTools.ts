@@ -588,8 +588,7 @@ function blocAdresse(p: Palais): string[] {
 }
 
 type PalaisGetResult =
-  | { ok: true; structured: PalaisGetOutput; text: string }
-  | { ok: false; text: string };
+  { ok: true; structured: PalaisGetOutput; text: string } | { ok: false; text: string };
 
 export function palaisGet(input: PalaisGetInput): PalaisGetResult {
   const greffeNumber = input.greffe_number?.trim() || undefined;
