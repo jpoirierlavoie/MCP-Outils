@@ -71,13 +71,7 @@ const READ_ONLY_LOCAL_ANNOTATIONS = {
 } as const;
 
 type ToolFamily =
-  | "calcul"
-  | "recours"
-  | "greffe"
-  | "registre"
-  | "adresse"
-  | "terminologie"
-  | "economie";
+  "calcul" | "recours" | "greffe" | "registre" | "adresse" | "terminologie" | "economie";
 
 export interface OutilsBindings {
   DB_TERMINOLOGIE?: D1Database;

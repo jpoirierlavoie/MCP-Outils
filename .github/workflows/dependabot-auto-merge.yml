@@ -50,10 +50,10 @@ jobs:
             github_actions|github-actions) ;;
             npm_and_yarn|npm)
               case "$DEP_TYPE" in
-                direct:development)
+                direct:development|indirect)
                   case ",${DEP_NAMES// /}," in
-                    *,zod,*|*,@poirierlavoie/mcp-socle,*)
-                      echo "Skipping auto-merge for bundled runtime package (${DEP_NAMES}); merge manually so deploy.yml runs."
+                    *,zod,*|*,@poirierlavoie/mcp-socle,*|*,@biomejs/biome,*)
+                      echo "Skipping auto-merge for bundled/formatter package (${DEP_NAMES}); merge manually."
                       exit 0
                       ;;
                   esac
